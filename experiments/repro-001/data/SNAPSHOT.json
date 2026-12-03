@@ -1,0 +1,51 @@
+{
+  "snapshot_id": "cosmosalpha-zenodo-23857833",
+  "snapshot_sha256": "0300f42f1f35681b2f6176ffe4134767995ca9904fca569cc228743f2300e0c3",
+  "created_at": "2026-12-02T15:23:05+00:00",
+  "source": {
+    "title": "A-shares Daily Equity Dataset for CosmosAlpha Reproducibility",
+    "doi": "10.5281/zenodo.23857833",
+    "record_url": "https://zenodo.org/records/23857833",
+    "download_url": "https://zenodo.org/records/23857833/files/data.zip?download=1",
+    "publication_date": "2026-11-01",
+    "license": "cc-by-4.0",
+    "referenced_by": "CosmosAlpha README / arXiv:2611.04555"
+  },
+  "archive": {
+    "file": "data.zip",
+    "bytes": 536128200,
+    "md5": "2453b7658b82a7ac208c4a739350c437",
+    "md5_matches_zenodo": true,
+    "sha256": "fbe16e9e555562a6d9d4943628aa1dcddd87afcb0be545d7891b08f9cb8882c7"
+  },
+  "providers": {
+    "qlib_bin": {
+      "tree_sha256": "d35eb6575d8b53ebf15f0801c5fe8bc6f55de23eafdd66de22593c934e49f680",
+      "file_count": 54399,
+      "bytes": 556433826,
+      "calendar_first": "2010-01-04",
+      "calendar_last": "2026-03-18",
+      "calendar_days": 3933,
+      "instrument_dirs": 5439
+    },
+    "qlib_exposure_bin": {
+      "tree_sha256": "d1eddef21d8659c1e097e5b8d75292204d93d365f38f588d758a765e24d60bfb",
+      "file_count": 27221,
+      "bytes": 294631007,
+      "calendar_first": "2010-01-04",
+      "calendar_last": "2026-03-18",
+      "calendar_days": 3933,
+      "instrument_dirs": 5439
+    },
+    "qlib_mask_bin": {
+      "tree_sha256": "e8928e4328e0f92db27ba46edd9b98874282ae2dac0e177c4c24a5ce9b7ccfc1",
+      "file_count": 22037,
+      "bytes": 229622314,
+      "calendar_first": "2010-01-04",
+      "calendar_last": "2026-03-18",
+      "calendar_days": 3933,
+      "instrument_dirs": 5439
+    }
+  },
+  "verify": "Recompute FILES.sha256 and compare; snapshot_sha256 = sha256(FILES.sha256 bytes)."
+}
