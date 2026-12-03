@@ -1,0 +1,1 @@
+{"factor_id":"7d4c03b97aaea5636175b1f63696f1f5fa168922a3c380e741e67b0403a02628","is_valid":true,"issues":[],"normalized_expression":"mul(rank(returns), ts_zscore(free_turn, 5))","proposal_id":"proposal-6d8ee4b5deea4342d54c444d","required_fields":["free_turn","returns"],"required_lookback":5,"schema_version":"validation-report/1.0","validator_version":"expression-validator/1.0"}

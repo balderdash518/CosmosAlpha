@@ -1,0 +1,1 @@
+{"correlation_total_seconds":16.98709880000024,"exposure_decode_seconds":0.6747275000016089,"flow_converged":[true,true],"flow_iterations":[27,27],"flow_total_seconds":0.04429349999918486,"pairwise_correlation_seconds":16.30994869999995,"round_id":14,"run_id":"graph-csi300-001","schema_version":"graph-telemetry/1.0","w_construction_seconds":0.05030840000108583}

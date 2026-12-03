@@ -1,0 +1,2703 @@
+{
+ "csi300": {
+  "run": "graph-csi300-001",
+  "attempts_total": 100,
+  "attempt_status": {
+   "success": 52,
+   "no_child": 41,
+   "invalid_expression": 7
+  },
+  "attempt_outcome_codes": {
+   "UNEXPECTED_ATTEMPT_FAILURE": 36,
+   "COMPLEXITY_EXCEEDED": 29,
+   "FUTURE_DATA_ACCESS": 5,
+   "EVALUATION_FAILED": 4,
+   "LLM_FAILED": 1,
+   "DUPLICATE_ATTEMPT": 1
+  },
+  "rounds": 26,
+  "attempts_zero_child": 48,
+  "attempts_zero_fertility": 81,
+  "distinct_parents": 29,
+  "top_parents": [
+   {
+    "parent": "04990cc1",
+    "attempts": 5,
+    "rounds": [
+     1,
+     2,
+     4,
+     5,
+     6
+    ],
+    "children": 5,
+    "fertile_attempts": 3,
+    "statuses": [
+     "no_child",
+     "success",
+     "no_child",
+     "success",
+     "success"
+    ],
+    "expr": "add(mul(0.5, rank(div(sub(close, vwap), vwap))), mul(0.5, rank(decay_linear(free_turn, 5))))",
+    "rank_ic": -0.06232560937000752
+   },
+   {
+    "parent": "56bca48a",
+    "attempts": 5,
+    "rounds": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "children": 3,
+    "fertile_attempts": 2,
+    "statuses": [
+     "success",
+     "no_child",
+     "success",
+     "no_child",
+     "no_child"
+    ],
+    "expr": "sub(0, mul(sub(div(open, div(close, add(1, returns))), 1), decay_linear(free_turn, 5)))",
+    "rank_ic": -0.013707253344907517
+   },
+   {
+    "parent": "3a5e598d",
+    "attempts": 5,
+    "rounds": [
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "children": 1,
+    "fertile_attempts": 0,
+    "statuses": [
+     "invalid_expression",
+     "no_child",
+     "no_child",
+     "no_child",
+     "success"
+    ],
+    "expr": "rank(decay_linear(mul(mul(rank(free_turn), rank(div(sub(vwap, close), vwap))), rank(div(sub(open, close), open))), 5))",
+    "rank_ic": 0.026394437912043236
+   },
+   {
+    "parent": "55655bf1",
+    "attempts": 5,
+    "rounds": [
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "children": 2,
+    "fertile_attempts": 0,
+    "statuses": [
+     "no_child",
+     "success",
+     "no_child",
+     "no_child",
+     "no_child"
+    ],
+    "expr": "ts_zscore(mul(mul(sub(div(mul(open, add(1, returns)), close), 1), free_turn), sub(1, div(close, vwap))), 20)",
+    "rank_ic": -0.010999085337860566
+   },
+   {
+    "parent": "2d0902d3",
+    "attempts": 5,
+    "rounds": [
+     15,
+     17,
+     18,
+     19,
+     20
+    ],
+    "children": 2,
+    "fertile_attempts": 0,
+    "statuses": [
+     "no_child",
+     "no_child",
+     "no_child",
+     "no_child",
+     "success"
+    ],
+    "expr": "mul(rank(div(sub(close, vwap), sub(high, low))), rank(div(div(ts_sum(free_turn, 5), 5), div(ts_sum(free_turn, 20), 20))))",
+    "rank_ic": -0.05014318173665362
+   },
+   {
+    "parent": "e876ae48",
+    "attempts": 5,
+    "rounds": [
+     14,
+     15,
+     16,
+     18,
+     19
+    ],
+    "children": 0,
+    "fertile_attempts": 0,
+    "statuses": [
+     "no_child",
+     "no_child",
+     "no_child",
+     "no_child",
+     "no_child"
+    ],
+    "expr": "add(mul(rank(ts_zscore(sub(div(close, vwap), 1), 10)), 0.5), mul(rank(ts_zscore(free_turn, 20)), 0.5))",
+    "rank_ic": -0.05193744002766041
+   },
+   {
+    "parent": "d2e2b951",
+    "attempts": 5,
+    "rounds": [
+     11,
+     15,
+     16,
+     17,
+     19
+    ],
+    "children": 3,
+    "fertile_attempts": 0,
+    "statuses": [
+     "success",
+     "no_child",
+     "no_child",
+     "success",
+     "no_child"
+    ],
+    "expr": "mul(rank(div(div(sub(close, vwap), vwap), div(sub(high, low), vwap))), rank(decay_linear(free_turn, 5)))",
+    "rank_ic": -0.05701191584117301
+   },
+   {
+    "parent": "24c66969",
+    "attempts": 5,
+    "rounds": [
+     0,
+     1,
+     2,
+     7,
+     8
+    ],
+    "children": 8,
+    "fertile_attempts": 4,
+    "statuses": [
+     "success",
+     "no_child",
+     "success",
+     "success",
+     "success"
+    ],
+    "expr": "decay_linear(div(sub(close, low), sub(high, low)), 5)",
+    "rank_ic": -0.05173544379093034
+   }
+  ],
+  "dead_end_parents": [
+   {
+    "parent": "d2e2b951",
+    "attempts": 5,
+    "rounds": [
+     11,
+     15,
+     16,
+     17,
+     19
+    ],
+    "children": 3,
+    "statuses": [
+     "success",
+     "no_child",
+     "no_child",
+     "success",
+     "no_child"
+    ],
+    "expr": "mul(rank(div(div(sub(close, vwap), vwap), div(sub(high, low), vwap))), rank(decay_linear(free_turn, 5)))",
+    "rank_ic": -0.05701191584117301
+   },
+   {
+    "parent": "3a5e598d",
+    "attempts": 5,
+    "rounds": [
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "children": 1,
+    "statuses": [
+     "invalid_expression",
+     "no_child",
+     "no_child",
+     "no_child",
+     "success"
+    ],
+    "expr": "rank(decay_linear(mul(mul(rank(free_turn), rank(div(sub(vwap, close), vwap))), rank(div(sub(open, close), open))), 5))",
+    "rank_ic": 0.026394437912043236
+   },
+   {
+    "parent": "e876ae48",
+    "attempts": 5,
+    "rounds": [
+     14,
+     15,
+     16,
+     18,
+     19
+    ],
+    "children": 0,
+    "statuses": [
+     "no_child",
+     "no_child",
+     "no_child",
+     "no_child",
+     "no_child"
+    ],
+    "expr": "add(mul(rank(ts_zscore(sub(div(close, vwap), 1), 10)), 0.5), mul(rank(ts_zscore(free_turn, 20)), 0.5))",
+    "rank_ic": -0.05193744002766041
+   },
+   {
+    "parent": "2d0902d3",
+    "attempts": 5,
+    "rounds": [
+     15,
+     17,
+     18,
+     19,
+     20
+    ],
+    "children": 2,
+    "statuses": [
+     "no_child",
+     "no_child",
+     "no_child",
+     "no_child",
+     "success"
+    ],
+    "expr": "mul(rank(div(sub(close, vwap), sub(high, low))), rank(div(div(ts_sum(free_turn, 5), 5), div(ts_sum(free_turn, 20), 20))))",
+    "rank_ic": -0.05014318173665362
+   },
+   {
+    "parent": "55655bf1",
+    "attempts": 5,
+    "rounds": [
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "children": 2,
+    "statuses": [
+     "no_child",
+     "success",
+     "no_child",
+     "no_child",
+     "no_child"
+    ],
+    "expr": "ts_zscore(mul(mul(sub(div(mul(open, add(1, returns)), close), 1), free_turn), sub(1, div(close, vwap))), 20)",
+    "rank_ic": -0.010999085337860566
+   },
+   {
+    "parent": "f4c75338",
+    "attempts": 3,
+    "rounds": [
+     7,
+     11,
+     12
+    ],
+    "children": 3,
+    "statuses": [
+     "success",
+     "no_child",
+     "success"
+    ],
+    "expr": "add(add(rank(sub(div(mul(open, add(returns, 1)), close), 1)), rank(decay_linear(div(sub(high, close), sub(high, low)), 5))), mul(rank(decay_linear(div(sub(high,",
+    "rank_ic": 0.041990441460389355
+   },
+   {
+    "parent": "c8b4f769",
+    "attempts": 3,
+    "rounds": [
+     9,
+     10,
+     12
+    ],
+    "children": 4,
+    "statuses": [
+     "no_child",
+     "success",
+     "success"
+    ],
+    "expr": "mul(mul(rank(sub(div(close, vwap), 1)), rank(free_turn)), add(0.5, mul(0.5, sigmoid(mul(sub(mul(volume, 20), ts_sum(volume, 20)), 1000)))))",
+    "rank_ic": -0.05626815963355527
+   },
+   {
+    "parent": "298b0912",
+    "attempts": 3,
+    "rounds": [
+     14,
+     20,
+     25
+    ],
+    "children": 5,
+    "statuses": [
+     "success",
+     "success",
+     "success"
+    ],
+    "expr": "mul(rank(div(sub(close, vwap), sub(high, low))), rank(decay_linear(free_turn, 10)))",
+    "rank_ic": -0.054680449308446746
+   }
+  ],
+  "attempts_on_dead_end_parents": 34,
+  "candidates_total": 166,
+  "candidate_outcome": {
+   "accepted": 74,
+   "rejected": 16,
+   "other_failure": 71,
+   "evaluation_failure": 4,
+   "duplicate": 1
+  },
+  "candidate_reasons": {
+   "PASS_RANKIC_THRESHOLD": 74,
+   "FAIL_RANKIC_THRESHOLD": 16,
+   "UNEXPECTED_ATTEMPT_FAILURE": 36,
+   "COMPLEXITY_EXCEEDED": 29,
+   "FUTURE_DATA_ACCESS": 5,
+   "LOW_EFFECTIVE_DATE_RATIO": 4,
+   "LLM_FAILED": 1,
+   "DUPLICATE_ATTEMPT": 1
+  },
+  "candidate_failure_codes": {
+   "COMPLEXITY_EXCEEDED": 29,
+   "FUTURE_DATA_ACCESS": 5,
+   "LLM_FAILED": 1
+  },
+  "candidate_gate": {
+   "DUPLICATE_ATTEMPT": 1
+  },
+  "failure_examples": [
+   {
+    "round": "1",
+    "outcome": "other_failure",
+    "code": "",
+    "msg": "",
+    "expr": ""
+   },
+   {
+    "round": "1",
+    "outcome": "other_failure",
+    "code": "",
+    "msg": "",
+    "expr": ""
+   },
+   {
+    "round": "1",
+    "outcome": "other_failure",
+    "code": "",
+    "msg": "",
+    "expr": ""
+   },
+   {
+    "round": "1",
+    "outcome": "other_failure",
+    "code": "",
+    "msg": "",
+    "expr": ""
+   },
+   {
+    "round": "2",
+    "outcome": "other_failure",
+    "code": "COMPLEXITY_EXCEEDED",
+    "msg": "expression AST depth limit exceeded",
+    "expr": ""
+   },
+   {
+    "round": "2",
+    "outcome": "other_failure",
+    "code": "FUTURE_DATA_ACCESS",
+    "msg": "negative windows are forbidden",
+    "expr": ""
+   }
+  ],
+  "validation_reports": 200,
+  "validation_invalid": 47,
+  "validation_error_codes": {
+   "FUTURE_DATA_ACCESS": 12,
+   "COMPLEXITY_EXCEEDED": 35
+  },
+  "validation_examples": [
+   [
+    "FUTURE_DATA_ACCESS: negative windows are forbidden"
+   ],
+   [
+    "COMPLEXITY_EXCEEDED: expression AST depth limit exceeded"
+   ],
+   [
+    "FUTURE_DATA_ACCESS: negative windows are forbidden"
+   ],
+   [
+    "COMPLEXITY_EXCEEDED: expression AST depth limit exceeded"
+   ],
+   [
+    "COMPLEXITY_EXCEEDED: expression AST depth limit exceeded"
+   ],
+   [
+    "COMPLEXITY_EXCEEDED: expression AST depth limit exceeded"
+   ],
+   [
+    "COMPLEXITY_EXCEEDED: expression AST depth limit exceeded"
+   ],
+   [
+    "FUTURE_DATA_ACCESS: negative windows are forbidden"
+   ]
+  ],
+  "by_round": [
+   {
+    "round": -1,
+    "n_new": 2,
+    "mean_absric": 0.03272134856791893,
+    "mean_q": 0.6062325630609101,
+    "best_absric_so_far": 0.05173544379093034,
+    "best_q_so_far": 0.6879155162911342
+   },
+   {
+    "round": 0,
+    "n_new": 4,
+    "mean_absric": 0.05040329915174936,
+    "mean_q": 0.6544884114447429,
+    "best_absric_so_far": 0.06232560937000752,
+    "best_q_so_far": 0.6939824970575729
+   },
+   {
+    "round": 1,
+    "n_new": 0,
+    "mean_absric": null,
+    "mean_q": null,
+    "best_absric_so_far": 0.06232560937000752,
+    "best_q_so_far": 0.6939824970575729
+   },
+   {
+    "round": 2,
+    "n_new": 6,
+    "mean_absric": 0.04235168440318465,
+    "mean_q": 0.6091364068534161,
+    "best_absric_so_far": 0.06232560937000752,
+    "best_q_so_far": 0.7535340860500005
+   },
+   {
+    "round": 3,
+    "n_new": 0,
+    "mean_absric": null,
+    "mean_q": null,
+    "best_absric_so_far": 0.06232560937000752,
+    "best_q_so_far": 0.7535340860500005
+   },
+   {
+    "round": 4,
+    "n_new": 0,
+    "mean_absric": null,
+    "mean_q": null,
+    "best_absric_so_far": 0.06232560937000752,
+    "best_q_so_far": 0.7535340860500005
+   },
+   {
+    "round": 5,
+    "n_new": 6,
+    "mean_absric": 0.04532034880929922,
+    "mean_q": 0.6634045864023871,
+    "best_absric_so_far": 0.06232560937000752,
+    "best_q_so_far": 0.7535340860500005
+   },
+   {
+    "round": 6,
+    "n_new": 6,
+    "mean_absric": 0.05325750668618993,
+    "mean_q": 0.6445168121351637,
+    "best_absric_so_far": 0.06791069278836208,
+    "best_q_so_far": 0.7535340860500005
+   },
+   {
+    "round": 7,
+    "n_new": 7,
+    "mean_absric": 0.03175795431017793,
+    "mean_q": 0.5709076176125654,
+    "best_absric_so_far": 0.06791069278836208,
+    "best_q_so_far": 0.7581232566850179
+   },
+   {
+    "round": 8,
+    "n_new": 4,
+    "mean_absric": 0.018080100300253532,
+    "mean_q": 0.4357163977177184,
+    "best_absric_so_far": 0.06791069278836208,
+    "best_q_so_far": 0.7581232566850179
+   },
+   {
+    "round": 9,
+    "n_new": 0,
+    "mean_absric": null,
+    "mean_q": null,
+    "best_absric_so_far": 0.06791069278836208,
+    "best_q_so_far": 0.7581232566850179
+   },
+   {
+    "round": 10,
+    "n_new": 8,
+    "mean_absric": 0.04319520943200263,
+    "mean_q": 0.5678451805323215,
+    "best_absric_so_far": 0.06791069278836208,
+    "best_q_so_far": 0.7581232566850179
+   },
+   {
+    "round": 11,
+    "n_new": 5,
+    "mean_absric": 0.03264813543498736,
+    "mean_q": 0.5772036985065107,
+    "best_absric_so_far": 0.06791069278836208,
+    "best_q_so_far": 0.7581232566850179
+   },
+   {
+    "round": 12,
+    "n_new": 8,
+    "mean_absric": 0.03628703342973169,
+    "mean_q": 0.5289312953810517,
+    "best_absric_so_far": 0.06791069278836208,
+    "best_q_so_far": 0.7581232566850179
+   },
+   {
+    "round": 13,
+    "n_new": 5,
+    "mean_absric": 0.03891523879964736,
+    "mean_q": 0.5647875967127736,
+    "best_absric_so_far": 0.06791069278836208,
+    "best_q_so_far": 0.7581232566850179
+   },
+   {
+    "round": 14,
+    "n_new": 4,
+    "mean_absric": 0.040644590871105626,
+    "mean_q": 0.5864605021614606,
+    "best_absric_so_far": 0.06791069278836208,
+    "best_q_so_far": 0.7581232566850179
+   },
+   {
+    "round": 15,
+    "n_new": 0,
+    "mean_absric": null,
+    "mean_q": null,
+    "best_absric_so_far": 0.06791069278836208,
+    "best_q_so_far": 0.7581232566850179
+   },
+   {
+    "round": 16,
+    "n_new": 0,
+    "mean_absric": null,
+    "mean_q": null,
+    "best_absric_so_far": 0.06791069278836208,
+    "best_q_so_far": 0.7581232566850179
+   },
+   {
+    "round": 17,
+    "n_new": 4,
+    "mean_absric": 0.03224785745115321,
+    "mean_q": 0.525293493669519,
+    "best_absric_so_far": 0.06791069278836208,
+    "best_q_so_far": 0.7581232566850179
+   },
+   {
+    "round": 18,
+    "n_new": 0,
+    "mean_absric": null,
+    "mean_q": null,
+    "best_absric_so_far": 0.06791069278836208,
+    "best_q_so_far": 0.7581232566850179
+   },
+   {
+    "round": 19,
+    "n_new": 0,
+    "mean_absric": null,
+    "mean_q": null,
+    "best_absric_so_far": 0.06791069278836208,
+    "best_q_so_far": 0.7581232566850179
+   },
+   {
+    "round": 20,
+    "n_new": 5,
+    "mean_absric": 0.029758239702933,
+    "mean_q": 0.5073663294724469,
+    "best_absric_so_far": 0.06791069278836208,
+    "best_q_so_far": 0.7581232566850179
+   },
+   {
+    "round": 21,
+    "n_new": 0,
+    "mean_absric": null,
+    "mean_q": null,
+    "best_absric_so_far": 0.06791069278836208,
+    "best_q_so_far": 0.7581232566850179
+   },
+   {
+    "round": 22,
+    "n_new": 6,
+    "mean_absric": 0.05341611413655085,
+    "mean_q": 0.6563816645485946,
+    "best_absric_so_far": 0.06791069278836208,
+    "best_q_so_far": 0.7581232566850179
+   },
+   {
+    "round": 23,
+    "n_new": 5,
+    "mean_absric": 0.040978982903039134,
+    "mean_q": 0.6367511277438209,
+    "best_absric_so_far": 0.06791069278836208,
+    "best_q_so_far": 0.7581232566850179
+   },
+   {
+    "round": 24,
+    "n_new": 3,
+    "mean_absric": 0.0442889322250636,
+    "mean_q": 0.6544958689583176,
+    "best_absric_so_far": 0.06791069278836208,
+    "best_q_so_far": 0.7581232566850179
+   },
+   {
+    "round": 25,
+    "n_new": 2,
+    "mean_absric": 0.04846237356568853,
+    "mean_q": 0.6496948543437764,
+    "best_absric_so_far": 0.06791069278836208,
+    "best_q_so_far": 0.7581232566850179
+   }
+  ],
+  "thirds": [
+   {
+    "n": 30,
+    "mean_absric": 0.0432364724738113,
+    "median_absric": 0.04808973137463252,
+    "mean_q": 0.623965270693804,
+    "share_absric_ge_0.04": 0.6666666666666666
+   },
+   {
+    "n": 29,
+    "mean_absric": 0.03580679852496583,
+    "median_absric": 0.04124117302801528,
+    "mean_q": 0.5387837777542376,
+    "share_absric_ge_0.04": 0.5517241379310345
+   },
+   {
+    "n": 29,
+    "mean_absric": 0.04122565982568169,
+    "median_absric": 0.04532534398329167,
+    "mean_q": 0.5989231231813562,
+    "share_absric_ge_0.04": 0.6206896551724138
+   }
+  ],
+  "top5_nodes": [
+   {
+    "round": 6,
+    "ric": -0.06791069278836208,
+    "q": 0.6715481105331816,
+    "expr": "rank(mul(decay_linear(div(sub(close, vwap), sub(high, low)), 5), add(0.5, rank(free_turn))))"
+   },
+   {
+    "round": 10,
+    "ric": 0.06546690910467634,
+    "q": 0.6666666666666666,
+    "expr": "rank(mul(decay_linear(sub(0, div(sub(close, vwap), sub(high, low))), 5), rank(div(ts_sum(free_turn, 5), 5))))"
+   },
+   {
+    "round": 25,
+    "ric": 0.06479450529258515,
+    "q": 0.7046615125837158,
+    "expr": "sub(0, mul(rank(decay_linear(div(sub(close, vwap), sub(high, low)), 5)), sigmoid(ts_zscore(free_turn, 5))))"
+   },
+   {
+    "round": 13,
+    "ric": -0.06466437266406282,
+    "q": 0.6666666666666666,
+    "expr": "div(add(add(rank(div(sub(close, vwap), sub(high, low))), rank(ts_sum(returns, 5))), rank(div(sub(free_turn, delay(free_turn, 5)), delay(free_turn, 5)))), 3)"
+   },
+   {
+    "round": 11,
+    "ric": -0.06457087047004793,
+    "q": 0.7019353740569447,
+    "expr": "decay_linear(mul(div(sub(close, vwap), sub(high, low)), div(add(rank(free_turn), rank(volume)), 2)), 5)"
+   }
+  ],
+  "child_vs_parent": {
+   "n": 88,
+   "share_absric_improved": 0.5227272727272727,
+   "mean_delta_absric": 0.002309082397463262,
+   "median_delta_absric": 0.0006161600806990353,
+   "share_q_improved": 0.3977272727272727,
+   "mean_delta_q": -0.0021949432558115863
+  },
+  "lineage_depth": {
+   "0": 2,
+   "1": 11,
+   "2": 21,
+   "3": 27,
+   "4": 19,
+   "5": 8,
+   "6": 2
+  },
+  "root_share": {
+   "24c66969": 20,
+   "56bca48a": 70
+  },
+  "n_nodes": 90,
+  "field_usage_share": {
+   "open": 0.13333333333333333,
+   "high": 0.7333333333333333,
+   "low": 0.7333333333333333,
+   "close": 1.0,
+   "volume": 0.14444444444444443,
+   "vwap": 0.7,
+   "turn": 0.011111111111111112,
+   "free_turn": 0.9666666666666667,
+   "returns": 0.12222222222222222
+  },
+  "operator_usage_share": {
+   "sub": 1.0,
+   "div": 1.0,
+   "mul": 0.8777777777777778,
+   "rank": 0.7666666666666667,
+   "decay_linear": 0.5333333333333333,
+   "add": 0.4666666666666667,
+   "ts_zscore": 0.3888888888888889,
+   "ts_sum": 0.15555555555555556,
+   "ts_rank": 0.13333333333333333,
+   "sigmoid": 0.1,
+   "abs": 0.05555555555555555,
+   "delta": 0.03333333333333333,
+   "rank_sub": 0.03333333333333333,
+   "indneutralize": 0.03333333333333333
+  },
+  "window_usage": {
+   "5": 70,
+   "20": 52,
+   "10": 31
+  },
+  "family_share": {
+   "turnover": 0.9777777777777777,
+   "close_vs_vwap": 0.5444444444444444,
+   "close_location(CLV)": 0.3,
+   "volume": 0.14444444444444443,
+   "open_gap": 0.13333333333333333,
+   "past_return": 0.12222222222222222
+  },
+  "sign_share_negative_ic": 0.7444444444444445,
+  "hypothesis_expected_direction": {
+   "negative": 50,
+   "positive rank IC and higher next-day returns for high free-turnover stocks that close below VWAP and open": 1,
+   "negative next-day rank IC; high factor values predict lower next-day returns": 1,
+   "negative: higher values of the range-normalized close-versus-VWAP deviation weighted by abnormal free-float turnover predict lower next-day cross-sectional returns in csi300": 1,
+   "negative (higher factor value predicts lower next-day return, i.e. negative rank IC)": 1,
+   "positive for the long-short spread (long high-turnover below-VWAP stocks, short high-turnover above-VWAP stocks)": 1,
+   "Positive: higher close-location/low-abnormal-turnover scores should correspond to higher next-day returns.": 1,
+   "negative (higher signal score implies lower one-day-ahead return)": 1,
+   "Positive: higher factor scores should be associated with higher next-day returns.": 1,
+   "negative rank IC with next-day returns; higher factor values should predict lower next-day returns, with the top-ranked group retaining positive mean return after neutralization": 1,
+   "negative (higher signal predicts lower next-day return)": 1,
+   "negative: higher factor values predict lower next-day returns": 1,
+   "negative (higher composite score is associated with lower next-day return)": 1,
+   "negative next-day rank IC for the stated score; low-score-minus-high-score long-short spread positive": 1,
+   "positive": 11,
+   "negative rank IC; higher score predicts lower next-day returns": 1,
+   "positive: long stocks with high free-float turnover, close below vwap, and close in the lower part of the daily high-low range; short the opposite": 1,
+   "positive next-day rank IC and positive top-minus-bottom return spread": 1,
+   "positive: higher signal implies higher next-day return": 1,
+   "negative for higher close-location values, especially under elevated free_turn": 1,
+   "negative: higher composite values predict lower next-day cross-sectional returns (negative rank IC)": 1,
+   "positive rank IC; higher factor values predict higher next-day returns": 1,
+   "negative cross-sectional rank IC between the turnover/volume-conditioned close-location signal and next-day returns": 1,
+   "Positive rank IC: higher conditioned reversal score predicts higher next-day return; long-short spread positive in the long leg.": 1,
+   "negative rank IC (higher signal values predict lower next-day returns)": 1,
+   "negative rank IC: higher factor scores predict lower next-day returns": 1,
+   "negative; high factor values predict lower next-day returns": 1,
+   "higher factor values predict lower next-day returns (negative)": 1,
+   "negative: higher signal values predict lower next-day returns": 3,
+   "negative: higher factor values (close far above VWAP on elevated free-float turnover) predict lower next-day cross-sectional returns": 1,
+   "negative: higher close-location-with-turnover values predict lower next-day returns": 1,
+   "positive cross-sectional rank IC with next-day returns and positive top-20 mean next-day return": 1,
+   "negative (higher signal values predict lower next-day returns)": 1,
+   "negative: higher factor values should be associated with lower next-day returns": 1,
+   "Negative rank IC: higher factor values predict lower next-day cross-sectional returns.": 1,
+   "positive: higher factor values (overnight gap up, abnormally elevated free-float turnover surprise, close near the intraday low) predict higher next-day returns": 1,
+   "negative (higher signal value implies lower next-day relative return)": 1,
+   "negative rank IC; higher composite values predict lower next-day returns": 1,
+   "Negative rank IC; short high-signal stocks and long low-signal stocks.": 1,
+   "negative cross-sectional relation between close-to-VWAP overextension and next-day returns": 1,
+   "Positive: higher factor values should be associated with higher next-day returns.": 1
+  },
+  "hypothesis_keyword_share": {
+   "reversal": 0.6078431372549019,
+   "revert": 0.2549019607843137,
+   "momentum": 0.0392156862745098,
+   "continuation": 0.049019607843137254,
+   "overextended": 0.058823529411764705,
+   "exhaustion": 0.0392156862745098,
+   "liquidity": 0.803921568627451,
+   "crowd": 0.29411764705882354,
+   "fundamental": 0.058823529411764705,
+   "industry": 0.0,
+   "size": 0.029411764705882353,
+   "volatility": 0.10784313725490197,
+   "trend": 0.0196078431372549,
+   "close location": 0.11764705882352941,
+   "vwap": 0.7647058823529411,
+   "turnover": 0.9803921568627451
+  },
+  "n_hypotheses": 102,
+  "mean_pairwise_structure_sim": 0.1271261388122555,
+  "share_pairs_struct_edge": 0.3807740324594257,
+  "share_pairs_corr_edge": 0.4314606741573034,
+  "mean_corr_weight_on_edges": 0.5419278286863118,
+  "birth_max_abs_corr": {
+   "n": 94,
+   "median": 0.7570593603541236,
+   "share_ge_0.7": 0.6063829787234043,
+   "share_ge_0.5": 0.8191489361702128
+  },
+  "library_status": {
+   "accepted": 74,
+   "rejected": 20
+  },
+  "is_vs_oos": {
+   "n": 94,
+   "sign_agree": 1.0,
+   "mean_abs_is": 0.03929669915442781,
+   "mean_abs_oos": 0.039298502018783765
+  },
+  "llm_calls_final": 428,
+  "llm_status": {
+   "succeeded": 404,
+   "failed": 22,
+   "parse_failed": 2
+  },
+  "llm_by_step": {
+   "llm:factor_expression": {
+    "calls": 221,
+    "in_tok": 784635,
+    "out_tok": 394091,
+    "sec": 2786
+   },
+   "llm:hypothesis": {
+    "calls": 102,
+    "in_tok": 140897,
+    "out_tok": 193415,
+    "sec": 1524
+   },
+   "llm:graph_factor_design": {
+    "calls": 103,
+    "in_tok": 400600,
+    "out_tok": 429016,
+    "sec": 2970
+   },
+   "llm:factor_design": {
+    "calls": 2,
+    "in_tok": 7483,
+    "out_tok": 3271,
+    "sec": 25
+   }
+  },
+  "llm_tokens_total": 2353408,
+  "llm_failures": {
+   "?": 24
+  },
+  "first_last_generation": [
+   "2026-12-02T16:02:56.343526Z",
+   "2026-12-02T17:06:34.677838Z"
+  ]
+ },
+ "csi500": {
+  "run": "graph-csi500-001",
+  "attempts_total": 100,
+  "attempt_status": {
+   "no_child": 15,
+   "success": 82,
+   "invalid_expression": 3
+  },
+  "attempt_outcome_codes": {
+   "UNEXPECTED_ATTEMPT_FAILURE": 10,
+   "COMPLEXITY_EXCEEDED": 17,
+   "FUTURE_DATA_ACCESS": 15,
+   "EVALUATION_FAILED": 1,
+   "DUPLICATE_ATTEMPT": 3
+  },
+  "rounds": 26,
+  "attempts_zero_child": 18,
+  "attempts_zero_fertility": 79,
+  "distinct_parents": 46,
+  "top_parents": [
+   {
+    "parent": "f1a8dc2f",
+    "attempts": 5,
+    "rounds": [
+     16,
+     17,
+     19,
+     20,
+     21
+    ],
+    "children": 8,
+    "fertile_attempts": 1,
+    "statuses": [
+     "success",
+     "success",
+     "success",
+     "success",
+     "success"
+    ],
+    "expr": "mul(ts_zscore(div(sub(vwap, close), vwap), 10), rank(free_turn))",
+    "rank_ic": 0.0491503262761254
+   },
+   {
+    "parent": "6e187f89",
+    "attempts": 5,
+    "rounds": [
+     18,
+     19,
+     20,
+     21,
+     22
+    ],
+    "children": 9,
+    "fertile_attempts": 1,
+    "statuses": [
+     "success",
+     "success",
+     "success",
+     "success",
+     "success"
+    ],
+    "expr": "div(decay_linear(log(add(1, div(abs(returns), free_turn))), 20), ts_stddev(log(add(1, div(abs(returns), free_turn))), 20))",
+    "rank_ic": 0.009386754371264705
+   },
+   {
+    "parent": "0b892f8a",
+    "attempts": 5,
+    "rounds": [
+     0,
+     1,
+     2,
+     7,
+     8
+    ],
+    "children": 5,
+    "fertile_attempts": 2,
+    "statuses": [
+     "no_child",
+     "success",
+     "success",
+     "invalid_expression",
+     "success"
+    ],
+    "expr": "div(ts_sum(div(abs(returns), free_turn), 20), 20)",
+    "rank_ic": 0.005155745507103735
+   },
+   {
+    "parent": "23eb2376",
+    "attempts": 5,
+    "rounds": [
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "children": 2,
+    "fertile_attempts": 1,
+    "statuses": [
+     "no_child",
+     "success",
+     "no_child",
+     "no_child",
+     "success"
+    ],
+    "expr": "rank(sub(0, corr(sub(high, low), free_turn, 20)))",
+    "rank_ic": 0.010582609491626755
+   },
+   {
+    "parent": "2d69550f",
+    "attempts": 5,
+    "rounds": [
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "children": 8,
+    "fertile_attempts": 1,
+    "statuses": [
+     "no_child",
+     "success",
+     "success",
+     "success",
+     "success"
+    ],
+    "expr": "decay_linear(div(div(sub(close, vwap), vwap), free_turn), 5)",
+    "rank_ic": -0.06939351863831629
+   },
+   {
+    "parent": "45534f1c",
+    "attempts": 5,
+    "rounds": [
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "children": 5,
+    "fertile_attempts": 1,
+    "statuses": [
+     "no_child",
+     "success",
+     "success",
+     "no_child",
+     "success"
+    ],
+    "expr": "rank(indneutralize(decay_linear(div(sub(high, low), free_turn), 20)))",
+    "rank_ic": -0.00025706492367707004
+   },
+   {
+    "parent": "a13ae278",
+    "attempts": 5,
+    "rounds": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "children": 5,
+    "fertile_attempts": 1,
+    "statuses": [
+     "success",
+     "no_child",
+     "success",
+     "success",
+     "invalid_expression"
+    ],
+    "expr": "indneutralize(mul(decay_linear(div(sub(high, low), free_turn), 20), sub(decay_linear(div(sub(close, low), sub(high, low)), 5), 0.5)))",
+    "rank_ic": -0.040887111533463465
+   },
+   {
+    "parent": "9f64cf3d",
+    "attempts": 5,
+    "rounds": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "children": 4,
+    "fertile_attempts": 1,
+    "statuses": [
+     "success",
+     "no_child",
+     "success",
+     "success",
+     "no_child"
+    ],
+    "expr": "decay_linear(rank_sub(div(sub(high, low), close), free_turn), 20)",
+    "rank_ic": 0.0020305343098457407
+   }
+  ],
+  "dead_end_parents": [
+   {
+    "parent": "7b1610a9",
+    "attempts": 4,
+    "rounds": [
+     20,
+     21,
+     22,
+     23
+    ],
+    "children": 6,
+    "statuses": [
+     "invalid_expression",
+     "success",
+     "success",
+     "success"
+    ],
+    "expr": "add(mul(rank(ts_rank(div(div(sub(high, low), close), free_turn), 10)), 0.5), mul(rank(decay_linear(div(sub(close, vwap), sub(high, low)), 5)), 0.5))",
+    "rank_ic": -0.04204682369443535
+   }
+  ],
+  "attempts_on_dead_end_parents": 4,
+  "candidates_total": 192,
+  "candidate_outcome": {
+   "rejected": 62,
+   "other_failure": 42,
+   "accepted": 84,
+   "evaluation_failure": 1,
+   "duplicate": 3
+  },
+  "candidate_reasons": {
+   "FAIL_RANKIC_THRESHOLD": 62,
+   "UNEXPECTED_ATTEMPT_FAILURE": 10,
+   "COMPLEXITY_EXCEEDED": 17,
+   "PASS_RANKIC_THRESHOLD": 84,
+   "FUTURE_DATA_ACCESS": 15,
+   "LOW_EFFECTIVE_DATE_RATIO": 1,
+   "DUPLICATE_ATTEMPT": 3
+  },
+  "candidate_failure_codes": {
+   "COMPLEXITY_EXCEEDED": 17,
+   "FUTURE_DATA_ACCESS": 15
+  },
+  "candidate_gate": {
+   "DUPLICATE_ATTEMPT": 3
+  },
+  "failure_examples": [
+   {
+    "round": "0",
+    "outcome": "other_failure",
+    "code": "",
+    "msg": "",
+    "expr": ""
+   },
+   {
+    "round": "0",
+    "outcome": "other_failure",
+    "code": "",
+    "msg": "",
+    "expr": ""
+   },
+   {
+    "round": "1",
+    "outcome": "other_failure",
+    "code": "COMPLEXITY_EXCEEDED",
+    "msg": "expression AST depth limit exceeded",
+    "expr": ""
+   },
+   {
+    "round": "2",
+    "outcome": "other_failure",
+    "code": "FUTURE_DATA_ACCESS",
+    "msg": "negative windows are forbidden",
+    "expr": ""
+   },
+   {
+    "round": "2",
+    "outcome": "other_failure",
+    "code": "COMPLEXITY_EXCEEDED",
+    "msg": "expression AST depth limit exceeded",
+    "expr": ""
+   },
+   {
+    "round": "2",
+    "outcome": "other_failure",
+    "code": "FUTURE_DATA_ACCESS",
+    "msg": "negative windows are forbidden",
+    "expr": ""
+   }
+  ],
+  "validation_reports": 203,
+  "validation_invalid": 34,
+  "validation_error_codes": {
+   "COMPLEXITY_EXCEEDED": 18,
+   "FUTURE_DATA_ACCESS": 15,
+   "UNSUPPORTED_WINDOW": 1
+  },
+  "validation_examples": [
+   [
+    "COMPLEXITY_EXCEEDED: expression AST depth limit exceeded"
+   ],
+   [
+    "FUTURE_DATA_ACCESS: negative windows are forbidden"
+   ],
+   [
+    "FUTURE_DATA_ACCESS: negative windows are forbidden"
+   ],
+   [
+    "FUTURE_DATA_ACCESS: negative windows are forbidden"
+   ],
+   [
+    "COMPLEXITY_EXCEEDED: expression AST depth limit exceeded"
+   ],
+   [
+    "FUTURE_DATA_ACCESS: negative windows are forbidden"
+   ],
+   [
+    "COMPLEXITY_EXCEEDED: expression AST depth limit exceeded"
+   ],
+   [
+    "COMPLEXITY_EXCEEDED: expression AST depth limit exceeded"
+   ]
+  ],
+  "by_round": [
+   {
+    "round": -1,
+    "n_new": 2,
+    "mean_absric": 0.005429025423622884,
+    "mean_q": 0.42469416201473686,
+    "best_absric_so_far": 0.005702305340142033,
+    "best_q_so_far": 0.5742633718672003
+   },
+   {
+    "round": 0,
+    "n_new": 0,
+    "mean_absric": null,
+    "mean_q": null,
+    "best_absric_so_far": 0.005702305340142033,
+    "best_q_so_far": 0.5742633718672003
+   },
+   {
+    "round": 1,
+    "n_new": 3,
+    "mean_absric": 0.0031452595365564612,
+    "mean_q": 0.4206961812981593,
+    "best_absric_so_far": 0.005702305340142033,
+    "best_q_so_far": 0.5742633718672003
+   },
+   {
+    "round": 2,
+    "n_new": 5,
+    "mean_absric": 0.021114277606869743,
+    "mean_q": 0.6051208016663323,
+    "best_absric_so_far": 0.06519389752372104,
+    "best_q_so_far": 0.7657614038237481
+   },
+   {
+    "round": 3,
+    "n_new": 0,
+    "mean_absric": null,
+    "mean_q": null,
+    "best_absric_so_far": 0.06519389752372104,
+    "best_q_so_far": 0.7657614038237481
+   },
+   {
+    "round": 4,
+    "n_new": 7,
+    "mean_absric": 0.02232826708997427,
+    "mean_q": 0.5589384005534671,
+    "best_absric_so_far": 0.06519389752372104,
+    "best_q_so_far": 0.8254316384713795
+   },
+   {
+    "round": 5,
+    "n_new": 7,
+    "mean_absric": 0.014084783433457482,
+    "mean_q": 0.5333455290762131,
+    "best_absric_so_far": 0.06519389752372104,
+    "best_q_so_far": 0.8254316384713795
+   },
+   {
+    "round": 6,
+    "n_new": 0,
+    "mean_absric": null,
+    "mean_q": null,
+    "best_absric_so_far": 0.06519389752372104,
+    "best_q_so_far": 0.8254316384713795
+   },
+   {
+    "round": 7,
+    "n_new": 5,
+    "mean_absric": 0.015019381911460183,
+    "mean_q": 0.5358968783130795,
+    "best_absric_so_far": 0.06519389752372104,
+    "best_q_so_far": 0.8254316384713795
+   },
+   {
+    "round": 8,
+    "n_new": 6,
+    "mean_absric": 0.030365109269491392,
+    "mean_q": 0.6108503513457844,
+    "best_absric_so_far": 0.06519389752372104,
+    "best_q_so_far": 0.8254316384713795
+   },
+   {
+    "round": 9,
+    "n_new": 5,
+    "mean_absric": 0.03590994357750311,
+    "mean_q": 0.603373642292063,
+    "best_absric_so_far": 0.06636419998776225,
+    "best_q_so_far": 0.8254316384713795
+   },
+   {
+    "round": 10,
+    "n_new": 5,
+    "mean_absric": 0.05395635756553224,
+    "mean_q": 0.6603656616860755,
+    "best_absric_so_far": 0.06636419998776225,
+    "best_q_so_far": 0.8254316384713795
+   },
+   {
+    "round": 11,
+    "n_new": 5,
+    "mean_absric": 0.04821861850038161,
+    "mean_q": 0.6458758286332499,
+    "best_absric_so_far": 0.06636419998776225,
+    "best_q_so_far": 0.8254316384713795
+   },
+   {
+    "round": 12,
+    "n_new": 7,
+    "mean_absric": 0.043910929771944884,
+    "mean_q": 0.653024868026427,
+    "best_absric_so_far": 0.07373736923933608,
+    "best_q_so_far": 0.8254316384713795
+   },
+   {
+    "round": 13,
+    "n_new": 4,
+    "mean_absric": 0.00609330847387371,
+    "mean_q": 0.5252456391449153,
+    "best_absric_so_far": 0.07373736923933608,
+    "best_q_so_far": 0.8254316384713795
+   },
+   {
+    "round": 14,
+    "n_new": 7,
+    "mean_absric": 0.02410408388984105,
+    "mean_q": 0.6064855657598641,
+    "best_absric_so_far": 0.07373736923933608,
+    "best_q_so_far": 0.8254316384713795
+   },
+   {
+    "round": 15,
+    "n_new": 8,
+    "mean_absric": 0.02645173479317968,
+    "mean_q": 0.49336297059360323,
+    "best_absric_so_far": 0.07373736923933608,
+    "best_q_so_far": 0.8254316384713795
+   },
+   {
+    "round": 16,
+    "n_new": 7,
+    "mean_absric": 0.032301605656214157,
+    "mean_q": 0.6379921611623084,
+    "best_absric_so_far": 0.07373736923933608,
+    "best_q_so_far": 0.8254316384713795
+   },
+   {
+    "round": 17,
+    "n_new": 8,
+    "mean_absric": 0.02616398918988326,
+    "mean_q": 0.6490321297825098,
+    "best_absric_so_far": 0.07373736923933608,
+    "best_q_so_far": 0.8386651064291254
+   },
+   {
+    "round": 18,
+    "n_new": 7,
+    "mean_absric": 0.015194767693550005,
+    "mean_q": 0.5602502148644045,
+    "best_absric_so_far": 0.07373736923933608,
+    "best_q_so_far": 0.8386651064291254
+   },
+   {
+    "round": 19,
+    "n_new": 8,
+    "mean_absric": 0.027826327589084904,
+    "mean_q": 0.5860919883179243,
+    "best_absric_so_far": 0.07373736923933608,
+    "best_q_so_far": 0.8386651064291254
+   },
+   {
+    "round": 20,
+    "n_new": 5,
+    "mean_absric": 0.024305374453042483,
+    "mean_q": 0.4550379516186586,
+    "best_absric_so_far": 0.07373736923933608,
+    "best_q_so_far": 0.8386651064291254
+   },
+   {
+    "round": 21,
+    "n_new": 7,
+    "mean_absric": 0.036572828015753976,
+    "mean_q": 0.6519742381776849,
+    "best_absric_so_far": 0.07373736923933608,
+    "best_q_so_far": 0.8386651064291254
+   },
+   {
+    "round": 22,
+    "n_new": 8,
+    "mean_absric": 0.04617880059919864,
+    "mean_q": 0.6795567953637721,
+    "best_absric_so_far": 0.07373736923933608,
+    "best_q_so_far": 0.8747049180431948
+   },
+   {
+    "round": 23,
+    "n_new": 7,
+    "mean_absric": 0.02378260472110682,
+    "mean_q": 0.6343051974397574,
+    "best_absric_so_far": 0.07373736923933608,
+    "best_q_so_far": 0.8747049180431948
+   },
+   {
+    "round": 24,
+    "n_new": 7,
+    "mean_absric": 0.04723719568631986,
+    "mean_q": 0.6626408614838487,
+    "best_absric_so_far": 0.07373895445489759,
+    "best_q_so_far": 0.8747049180431948
+   },
+   {
+    "round": 25,
+    "n_new": 6,
+    "mean_absric": 0.021325416954521465,
+    "mean_q": 0.5437258549655599,
+    "best_absric_so_far": 0.07373895445489759,
+    "best_q_so_far": 0.8747049180431948
+   }
+  ],
+  "thirds": [
+   {
+    "n": 48,
+    "mean_absric": 0.027450222577070305,
+    "median_absric": 0.02257668851040301,
+    "mean_q": 0.579715462965228,
+    "share_absric_ge_0.04": 0.3333333333333333
+   },
+   {
+    "n": 48,
+    "mean_absric": 0.026122473642517685,
+    "median_absric": 0.02143196941837195,
+    "mean_q": 0.5925919380891581,
+    "share_absric_ge_0.04": 0.25
+   },
+   {
+    "n": 48,
+    "mean_absric": 0.033222266634601545,
+    "median_absric": 0.028235423385851485,
+    "mean_q": 0.6105245257718596,
+    "share_absric_ge_0.04": 0.375
+   }
+  ],
+  "top5_nodes": [
+   {
+    "round": 24,
+    "ric": 0.07373895445489759,
+    "q": 0.8266185588026739,
+    "expr": "sub(0, rank(mul(rank(decay_linear(div(sub(close, vwap), vwap), 5)), rank(decay_linear(turn, 5)))))"
+   },
+   {
+    "round": 12,
+    "ric": -0.07373736923933608,
+    "q": 0.6666666666666666,
+    "expr": "add(add(add(rank(decay_linear(div(sub(close, vwap), vwap), 5)), rank(div(sub(close, low), sub(high, low)))), rank(ts_zscore(free_turn, 20))), rank(ts_zscore(volume, 20)))"
+   },
+   {
+    "round": 22,
+    "ric": -0.07162544153991056,
+    "q": 0.7899740279555568,
+    "expr": "mul(sub(rank(decay_linear(div(sub(close, vwap), sub(high, low)), 5)), 0.5), mul(0.5, add(ts_rank(free_turn, 5), ts_rank(volume, 5))))"
+   },
+   {
+    "round": 12,
+    "ric": -0.06939351863831629,
+    "q": 0.8184255607235947,
+    "expr": "decay_linear(div(div(sub(close, vwap), vwap), free_turn), 5)"
+   },
+   {
+    "round": 21,
+    "ric": 0.06918594643915106,
+    "q": 0.7191424746327651,
+    "expr": "rank(decay_linear(mul(free_turn, sub(1, div(close, vwap))), 5))"
+   }
+  ],
+  "child_vs_parent": {
+   "n": 144,
+   "share_absric_improved": 0.5625,
+   "mean_delta_absric": 0.004596110979675756,
+   "median_delta_absric": 0.004156754566143468,
+   "share_q_improved": 0.4097222222222222,
+   "mean_delta_q": -0.02984065818677913
+  },
+  "lineage_depth": {
+   "0": 2,
+   "1": 6,
+   "2": 21,
+   "3": 45,
+   "4": 41,
+   "5": 21,
+   "6": 8,
+   "7": 2
+  },
+  "root_share": {
+   "3c45cb9b": 5,
+   "0b892f8a": 141
+  },
+  "n_nodes": 146,
+  "field_usage_share": {
+   "open": 0.0,
+   "high": 0.6027397260273972,
+   "low": 0.6027397260273972,
+   "close": 0.726027397260274,
+   "volume": 0.17123287671232876,
+   "vwap": 0.6301369863013698,
+   "turn": 0.03424657534246575,
+   "free_turn": 0.952054794520548,
+   "returns": 0.2191780821917808
+  },
+  "operator_usage_share": {
+   "div": 0.9726027397260274,
+   "sub": 0.9041095890410958,
+   "rank": 0.7054794520547946,
+   "mul": 0.6027397260273972,
+   "decay_linear": 0.5205479452054794,
+   "ts_zscore": 0.3150684931506849,
+   "add": 0.2876712328767123,
+   "abs": 0.1506849315068493,
+   "ts_stddev": 0.1506849315068493,
+   "ts_rank": 0.136986301369863,
+   "ts_sum": 0.13013698630136986,
+   "rank_sub": 0.13013698630136986,
+   "corr": 0.0958904109589041,
+   "indneutralize": 0.0684931506849315
+  },
+  "window_usage": {
+   "20": 135,
+   "10": 40,
+   "5": 86
+  },
+  "family_share": {
+   "turnover": 0.9863013698630136,
+   "close_vs_vwap": 0.410958904109589,
+   "past_return": 0.2191780821917808,
+   "close_location(CLV)": 0.17123287671232876,
+   "volume": 0.17123287671232876
+  },
+  "sign_share_negative_ic": 0.5684931506849316,
+  "hypothesis_expected_direction": {
+   "negative": 33,
+   "Positive: long stocks with strongly negative 20-day range-to-turnover correlation (VWAP-scaled range), short stocks with strongly positive correlation; expected sign of the long-short next-day return and of the rank IC is positive.": 1,
+   "positive": 28,
+   "positive: more negative 20-day range/VWAP-to-free_turn correlation, especially at low free_turn, predicts higher next-day cross-sectional returns": 1,
+   "Negative cross-sectional rank IC: higher signal values predict lower next-day returns; long low-signal, short high-signal.": 1,
+   "negative rank IC with next-day returns for the high-turnover/high-close-location signal; the reverse for the low-close-location side": 1,
+   "positive for the negated range-turnover correlation signal; stocks with more negative 20-session range/free-turnover correlation are expected to have higher next-day returns": 1,
+   "negative rank IC between the signal and forward returns; high-signal stocks are expected to underperform low-signal stocks": 1,
+   "negative: higher composite values predict lower next-day returns": 1,
+   "negative rank IC; higher factor values predict lower next-day returns": 1,
+   "negative (high factor values predict lower next-day returns)": 1,
+   "negative (higher conditioned turnover-normalized return predicts lower next-day relative return; short high, long low)": 1,
+   "positive (higher intraday amplitude per unit of free-float turnover predicts higher next-day return)": 1,
+   "negative cross-sectional rank IC versus next-day returns": 1,
+   "positive rank IC and higher next-day returns for higher factor values": 1,
+   "negative: higher turnover-normalized close-to-vwap deviation predicts lower next-day cross-sectional return": 1,
+   "negative: higher factor values predict lower next-day returns": 2,
+   "Positive: higher next-day returns for stocks with high free-float turnover and close below VWAP, with weaker or negative relative returns for high-turnover stocks closing above VWAP.": 1,
+   "negative: higher overextension predicts lower next-day return": 1,
+   "Positive: higher conditioned signal (close below VWAP, elevated free-turn, non-extreme volume) should correspond to higher next-day returns.": 1,
+   "positive: stocks with low close location in the daily high-low range and high free_turn are expected to have higher next-day returns than stocks with high close location and high free_turn": 1,
+   "negative: higher factor exposure predicts lower next-day cross-sectional returns": 1,
+   "positive cross-sectional rank IC with next-day returns; top-ranked stocks expected to outperform bottom-ranked stocks": 1,
+   "positive next-day cross-sectional rank IC (underweight high-turnover closes above VWAP, overweight high-turnover closes below VWAP)": 1,
+   "positive: higher smoothed VWAP-normalized range per unit of free-float turnover predicts higher next-day returns": 1,
+   "positive: higher conditioned range/turnover rank predicts higher next-day cross-sectional returns, with the effect concentrated where VWAP-close divergence confirms the intraday direction": 1,
+   "Negative: higher signal values (stretched close-to-VWAP gap combined with high free-float turnover) correspond to lower next-day cross-sectional returns.": 1,
+   "Positive for the negative-correlation rank signal: stocks with lower range–free-turnover correlation are expected to have higher next-day returns than stocks with higher correlation.": 1,
+   "positive cross-sectional rank IC for the conditioned reversal score, with lower IC volatility than the unconditioned score": 1,
+   "negative (higher smoothed VWAP deviation per unit of free-float turnover predicts lower next-day return; the equivalent sign-flipped construction should show a positive rank IC)": 1,
+   "negative correlation between the raw range-turnover co-movement signal and future returns (positive for the sign-flipped version), with the long side concentrated in low-correlation names": 1,
+   "Negative rank IC for the raw factor; positive expected return direction for the sign-inverted factor.": 1,
+   "positive: higher close-to-VWAP dislocation net of free-float turnover predicts higher next-day returns (monotone positive rank IC)": 1,
+   "positive: higher risk-adjusted illiquidity ranks correspond to higher next-day returns": 1,
+   "Conditional: positive for close-location strength under low free turnover; negative for close-location strength under high free turnover.": 1,
+   "positive cross-sectional rank IC and positive top-minus-bottom quintile next-day return": 1,
+   "negative cross-sectional rank IC; higher signal values predict lower next-day returns": 1,
+   "positive cross-sectional rank IC and positive top-quintile excess return": 1,
+   "positive: higher factor values, meaning a more persistently negative association between scaled intraday range and free-float turnover, predict higher next-day cross-sectional returns": 1,
+   "positive: higher signal values are associated with higher next-day neutralized returns": 1,
+   "Positive: higher values of the turnover-conditioned vwap-minus-close reversal signal predict higher next-day returns; the top-quintile spread over the bottom quintile is expected to be positive.": 1,
+   "negative: higher signal values predict lower next-day returns": 1
+  },
+  "hypothesis_keyword_share": {
+   "reversal": 0.4117647058823529,
+   "revert": 0.14705882352941177,
+   "momentum": 0.0196078431372549,
+   "continuation": 0.058823529411764705,
+   "overextended": 0.0392156862745098,
+   "exhaustion": 0.0,
+   "liquidity": 0.7941176470588235,
+   "crowd": 0.22549019607843138,
+   "fundamental": 0.058823529411764705,
+   "industry": 0.0196078431372549,
+   "size": 0.0784313725490196,
+   "volatility": 0.20588235294117646,
+   "trend": 0.0,
+   "close location": 0.10784313725490197,
+   "vwap": 0.5784313725490197,
+   "turnover": 0.9901960784313726
+  },
+  "n_hypotheses": 102,
+  "mean_pairwise_structure_sim": 0.06973127485247994,
+  "share_pairs_struct_edge": 0.22824752007557864,
+  "share_pairs_corr_edge": 0.2602739726027397,
+  "mean_corr_weight_on_edges": 0.4398973360089771,
+  "birth_max_abs_corr": {
+   "n": 147,
+   "median": 0.6043104353129383,
+   "share_ge_0.7": 0.36054421768707484,
+   "share_ge_0.5": 0.5918367346938775
+  },
+  "library_status": {
+   "rejected": 63,
+   "accepted": 84
+  },
+  "is_vs_oos": {
+   "n": 147,
+   "sign_agree": 1.0,
+   "mean_abs_is": 0.02887507808783847,
+   "mean_abs_oos": 0.028876547947470493
+  },
+  "llm_calls_final": 419,
+  "llm_status": {
+   "succeeded": 407,
+   "parse_failed": 3,
+   "failed": 9
+  },
+  "llm_by_step": {
+   "llm:graph_factor_design": {
+    "calls": 105,
+    "in_tok": 405180,
+    "out_tok": 408914,
+    "sec": 2922
+   },
+   "llm:factor_expression": {
+    "calls": 209,
+    "in_tok": 767760,
+    "out_tok": 261455,
+    "sec": 1959
+   },
+   "llm:hypothesis": {
+    "calls": 102,
+    "in_tok": 139724,
+    "out_tok": 177910,
+    "sec": 1400
+   },
+   "llm:expression_repair": {
+    "calls": 1,
+    "in_tok": 4463,
+    "out_tok": 3424,
+    "sec": 18
+   },
+   "llm:factor_design": {
+    "calls": 2,
+    "in_tok": 7730,
+    "out_tok": 2816,
+    "sec": 20
+   }
+  },
+  "llm_tokens_total": 2179376,
+  "llm_failures": {
+   "?": 12
+  },
+  "first_last_generation": [
+   "2026-12-02T17:21:11.075448Z",
+   "2026-12-02T18:28:48.103032Z"
+  ]
+ },
+ "csi1000": {
+  "run": "graph-csi1000-001",
+  "attempts_total": 100,
+  "attempt_status": {
+   "success": 58,
+   "no_child": 39,
+   "llm_failed": 1,
+   "invalid_expression": 2
+  },
+  "attempt_outcome_codes": {
+   "COMPLEXITY_EXCEEDED": 14,
+   "FUTURE_DATA_ACCESS": 17,
+   "UNEXPECTED_ATTEMPT_FAILURE": 32,
+   "EVALUATION_FAILED": 3,
+   "LLM_FAILED": 2,
+   "DUPLICATE_ATTEMPT": 2
+  },
+  "rounds": 26,
+  "attempts_zero_child": 42,
+  "attempts_zero_fertility": 87,
+  "distinct_parents": 33,
+  "top_parents": [
+   {
+    "parent": "fcb776bb",
+    "attempts": 5,
+    "rounds": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "children": 4,
+    "fertile_attempts": 1,
+    "statuses": [
+     "success",
+     "no_child",
+     "no_child",
+     "no_child",
+     "success"
+    ],
+    "expr": "decay_linear(rank(mul(mul(div(sub(close, low), sub(high, low)), sigmoid(mul(sub(high, low), 1000000))), rank(volume))), 5)",
+    "rank_ic": -0.032114706457360746
+   },
+   {
+    "parent": "61095ce5",
+    "attempts": 5,
+    "rounds": [
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "children": 2,
+    "fertile_attempts": 0,
+    "statuses": [
+     "no_child",
+     "no_child",
+     "no_child",
+     "success",
+     "no_child"
+    ],
+    "expr": "mul(mul(sub(rank(div(sub(close, low), sub(high, low))), 0.5), sub(rank(free_turn), 0.5)), div(add(mul(3, abs(ts_sum(returns, 5))), ts_sum(re",
+    "rank_ic": -0.007355225352235065
+   },
+   {
+    "parent": "95ca0fec",
+    "attempts": 5,
+    "rounds": [
+     18,
+     19,
+     20,
+     21,
+     22
+    ],
+    "children": 4,
+    "fertile_attempts": 0,
+    "statuses": [
+     "success",
+     "success",
+     "no_child",
+     "no_child",
+     "success"
+    ],
+    "expr": "sub(0, decay_linear(mul(rank(div(sub(close, vwap), sub(high, low))), rank(free_turn)), 5))",
+    "rank_ic": 0.06861042542839577
+   },
+   {
+    "parent": "e4ab99c1",
+    "attempts": 5,
+    "rounds": [
+     6,
+     7,
+     8,
+     10,
+     11
+    ],
+    "children": 5,
+    "fertile_attempts": 1,
+    "statuses": [
+     "success",
+     "success",
+     "no_child",
+     "success",
+     "no_child"
+    ],
+    "expr": "add(rank(div(sub(close, vwap), sub(high, low))), rank(free_turn))",
+    "rank_ic": -0.07581625180058192
+   },
+   {
+    "parent": "076b8561",
+    "attempts": 5,
+    "rounds": [
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    "children": 3,
+    "fertile_attempts": 0,
+    "statuses": [
+     "success",
+     "no_child",
+     "success",
+     "no_child",
+     "invalid_expression"
+    ],
+    "expr": "sub(rank(ts_stddev(div(sub(close, vwap), sub(high, low)), 10)), add(rank(ts_zscore(div(sub(close, vwap), sub(high, low)), 20)), rank(free_tu",
+    "rank_ic": 0.056567600590258386
+   },
+   {
+    "parent": "56f6aac1",
+    "attempts": 5,
+    "rounds": [
+     1,
+     5,
+     16,
+     17,
+     18
+    ],
+    "children": 6,
+    "fertile_attempts": 2,
+    "statuses": [
+     "success",
+     "no_child",
+     "no_child",
+     "success",
+     "success"
+    ],
+    "expr": "sub(0, rank(decay_linear(mul(rank(div(sub(close, vwap), sub(high, low))), sigmoid(rank(free_turn))), 5)))",
+    "rank_ic": 0.07330241842577619
+   },
+   {
+    "parent": "c3d2abe9",
+    "attempts": 5,
+    "rounds": [
+     6,
+     17,
+     18,
+     19,
+     20
+    ],
+    "children": 5,
+    "fertile_attempts": 1,
+    "statuses": [
+     "success",
+     "invalid_expression",
+     "success",
+     "success",
+     "no_child"
+    ],
+    "expr": "rank(mul(decay_linear(sub(div(add(sub(close, vwap), sub(close, low)), sub(high, low)), 0.5), 5), ts_zscore(free_turn, 20)))",
+    "rank_ic": -0.0039278939233578555
+   },
+   {
+    "parent": "ed52bed8",
+    "attempts": 5,
+    "rounds": [
+     6,
+     7,
+     9,
+     11,
+     13
+    ],
+    "children": 7,
+    "fertile_attempts": 2,
+    "statuses": [
+     "success",
+     "success",
+     "no_child",
+     "success",
+     "success"
+    ],
+    "expr": "mul(rank(div(sub(close, low), sub(high, low))), rank(ts_zscore(free_turn, 5)))",
+    "rank_ic": -0.03635474436345457
+   }
+  ],
+  "dead_end_parents": [
+   {
+    "parent": "8a621b59",
+    "attempts": 5,
+    "rounds": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "children": 3,
+    "statuses": [
+     "no_child",
+     "no_child",
+     "success",
+     "success",
+     "no_child"
+    ],
+    "expr": "sub(0, decay_linear(mul(sub(rank(div(sub(close, vwap), sub(high, low))), 0.5), ts_zscore(free_turn, 20)), 5))",
+    "rank_ic": 0.0012633825949667802
+   },
+   {
+    "parent": "61095ce5",
+    "attempts": 5,
+    "rounds": [
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "children": 2,
+    "statuses": [
+     "no_child",
+     "no_child",
+     "no_child",
+     "success",
+     "no_child"
+    ],
+    "expr": "mul(mul(sub(rank(div(sub(close, low), sub(high, low))), 0.5), sub(rank(free_turn), 0.5)), div(add(mul(3, abs(ts_sum(returns, 5))), ts_sum(returns, 5)), mul(4, a",
+    "rank_ic": -0.007355225352235065
+   },
+   {
+    "parent": "8fc8baa6",
+    "attempts": 5,
+    "rounds": [
+     13,
+     14,
+     15,
+     21,
+     22
+    ],
+    "children": 4,
+    "statuses": [
+     "success",
+     "success",
+     "success",
+     "no_child",
+     "no_child"
+    ],
+    "expr": "rank(mul(sub(1, div(abs(sub(close, vwap)), sub(high, low))), mul(sigmoid(ts_zscore(volume, 10)), mul(div(sub(close, low), sub(high, low)), ts_zscore(free_turn, ",
+    "rank_ic": -0.02699313824502373
+   },
+   {
+    "parent": "076b8561",
+    "attempts": 5,
+    "rounds": [
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    "children": 3,
+    "statuses": [
+     "success",
+     "no_child",
+     "success",
+     "no_child",
+     "invalid_expression"
+    ],
+    "expr": "sub(rank(ts_stddev(div(sub(close, vwap), sub(high, low)), 10)), add(rank(ts_zscore(div(sub(close, vwap), sub(high, low)), 20)), rank(free_turn)))",
+    "rank_ic": 0.056567600590258386
+   },
+   {
+    "parent": "95ca0fec",
+    "attempts": 5,
+    "rounds": [
+     18,
+     19,
+     20,
+     21,
+     22
+    ],
+    "children": 4,
+    "statuses": [
+     "success",
+     "success",
+     "no_child",
+     "no_child",
+     "success"
+    ],
+    "expr": "sub(0, decay_linear(mul(rank(div(sub(close, vwap), sub(high, low))), rank(free_turn)), 5))",
+    "rank_ic": 0.06861042542839577
+   },
+   {
+    "parent": "92cd237a",
+    "attempts": 4,
+    "rounds": [
+     1,
+     14,
+     15,
+     21
+    ],
+    "children": 4,
+    "statuses": [
+     "success",
+     "success",
+     "success",
+     "no_child"
+    ],
+    "expr": "sub(0, rank(decay_linear(sub(rank(div(sub(close, vwap), sub(high, low))), ts_rank(free_turn, 20)), 5)))",
+    "rank_ic": 0.007962830641782976
+   },
+   {
+    "parent": "8cc9321c",
+    "attempts": 4,
+    "rounds": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "children": 1,
+    "statuses": [
+     "llm_failed",
+     "no_child",
+     "no_child",
+     "success"
+    ],
+    "expr": "mul(rank(delta(div(sub(close, vwap), sub(high, low)), 5)), rank(free_turn))",
+    "rank_ic": -0.05530330013653792
+   },
+   {
+    "parent": "950c0fa6",
+    "attempts": 4,
+    "rounds": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "children": 4,
+    "statuses": [
+     "no_child",
+     "no_child",
+     "success",
+     "success"
+    ],
+    "expr": "mul(mul(sub(0, div(sub(close, vwap), abs(sub(close, vwap)))), mul(rank(abs(div(sub(close, vwap), sub(high, low)))), rank(abs(div(sub(close, vwap), sub(high, low",
+    "rank_ic": 0.05977998997163569
+   },
+   {
+    "parent": "468f3098",
+    "attempts": 4,
+    "rounds": [
+     12,
+     14,
+     15,
+     16
+    ],
+    "children": 3,
+    "statuses": [
+     "no_child",
+     "success",
+     "success",
+     "no_child"
+    ],
+    "expr": "sub(mul(rank(decay_linear(div(sub(close, vwap), add(sub(high, low), 0.0001)), 5)), rank(free_turn)), mul(0.5, rank(ts_stddev(div(sub(close, vwap), add(sub(high,",
+    "rank_ic": -0.06891978442963897
+   },
+   {
+    "parent": "05a6978e",
+    "attempts": 3,
+    "rounds": [
+     2,
+     3,
+     4
+    ],
+    "children": 2,
+    "statuses": [
+     "no_child",
+     "no_child",
+     "success"
+    ],
+    "expr": "add(rank(decay_linear(div(sub(close, vwap), sub(high, low)), 5)), rank(decay_linear(free_turn, 5)))",
+    "rank_ic": -0.08065136002412511
+   },
+   {
+    "parent": "417cd3e5",
+    "attempts": 3,
+    "rounds": [
+     20,
+     21,
+     22
+    ],
+    "children": 2,
+    "statuses": [
+     "no_child",
+     "no_child",
+     "success"
+    ],
+    "expr": "mul(rank(delta(div(sub(close, vwap), vwap), 5)), rank(ts_zscore(free_turn, 20)))",
+    "rank_ic": -0.05190014063979068
+   }
+  ],
+  "attempts_on_dead_end_parents": 47,
+  "candidates_total": 170,
+  "candidate_outcome": {
+   "accepted": 84,
+   "other_failure": 65,
+   "rejected": 16,
+   "evaluation_failure": 3,
+   "duplicate": 2
+  },
+  "candidate_reasons": {
+   "PASS_RANKIC_THRESHOLD": 84,
+   "COMPLEXITY_EXCEEDED": 14,
+   "FAIL_RANKIC_THRESHOLD": 16,
+   "FUTURE_DATA_ACCESS": 17,
+   "UNEXPECTED_ATTEMPT_FAILURE": 32,
+   "LOW_EFFECTIVE_DATE_RATIO": 3,
+   "LLM_FAILED": 2,
+   "DUPLICATE_ATTEMPT": 2
+  },
+  "candidate_failure_codes": {
+   "COMPLEXITY_EXCEEDED": 14,
+   "FUTURE_DATA_ACCESS": 17,
+   "LLM_FAILED": 2
+  },
+  "candidate_gate": {
+   "DUPLICATE_ATTEMPT": 2
+  },
+  "failure_examples": [
+   {
+    "round": "0",
+    "outcome": "other_failure",
+    "code": "COMPLEXITY_EXCEEDED",
+    "msg": "expression AST depth limit exceeded",
+    "expr": ""
+   },
+   {
+    "round": "1",
+    "outcome": "other_failure",
+    "code": "FUTURE_DATA_ACCESS",
+    "msg": "negative windows are forbidden",
+    "expr": ""
+   },
+   {
+    "round": "1",
+    "outcome": "other_failure",
+    "code": "FUTURE_DATA_ACCESS",
+    "msg": "negative windows are forbidden",
+    "expr": ""
+   },
+   {
+    "round": "1",
+    "outcome": "other_failure",
+    "code": "FUTURE_DATA_ACCESS",
+    "msg": "negative windows are forbidden",
+    "expr": ""
+   },
+   {
+    "round": "2",
+    "outcome": "other_failure",
+    "code": "",
+    "msg": "",
+    "expr": ""
+   },
+   {
+    "round": "2",
+    "outcome": "other_failure",
+    "code": "",
+    "msg": "",
+    "expr": ""
+   }
+  ],
+  "validation_reports": 201,
+  "validation_invalid": 40,
+  "validation_error_codes": {
+   "COMPLEXITY_EXCEEDED": 21,
+   "FUTURE_DATA_ACCESS": 18,
+   "SYNTAX_ERROR": 1
+  },
+  "validation_examples": [
+   [
+    "COMPLEXITY_EXCEEDED: expression AST depth limit exceeded"
+   ],
+   [
+    "COMPLEXITY_EXCEEDED: expression AST depth limit exceeded"
+   ],
+   [
+    "FUTURE_DATA_ACCESS: negative windows are forbidden"
+   ],
+   [
+    "FUTURE_DATA_ACCESS: negative windows are forbidden"
+   ],
+   [
+    "FUTURE_DATA_ACCESS: negative windows are forbidden"
+   ],
+   [
+    "COMPLEXITY_EXCEEDED: expression AST depth limit exceeded"
+   ],
+   [
+    "FUTURE_DATA_ACCESS: negative windows are forbidden"
+   ],
+   [
+    "COMPLEXITY_EXCEEDED: expression AST depth limit exceeded"
+   ]
+  ],
+  "by_round": [
+   {
+    "round": -1,
+    "n_new": 2,
+    "mean_absric": 0.054838254224756536,
+    "mean_q": 0.574021687108243,
+    "best_absric_so_far": 0.07756180199215233,
+    "best_q_so_far": 0.6888199472399775
+   },
+   {
+    "round": 0,
+    "n_new": 3,
+    "mean_absric": 0.05272337588295361,
+    "mean_q": 0.6274026608554457,
+    "best_absric_so_far": 0.07756180199215233,
+    "best_q_so_far": 0.8059137502049508
+   },
+   {
+    "round": 1,
+    "n_new": 5,
+    "mean_absric": 0.045817817866178855,
+    "mean_q": 0.5725058408282921,
+    "best_absric_so_far": 0.08065136002412511,
+    "best_q_so_far": 0.8253493456560745
+   },
+   {
+    "round": 2,
+    "n_new": 0,
+    "mean_absric": null,
+    "mean_q": null,
+    "best_absric_so_far": 0.08065136002412511,
+    "best_q_so_far": 0.8253493456560745
+   },
+   {
+    "round": 3,
+    "n_new": 0,
+    "mean_absric": null,
+    "mean_q": null,
+    "best_absric_so_far": 0.08065136002412511,
+    "best_q_so_far": 0.8253493456560745
+   },
+   {
+    "round": 4,
+    "n_new": 7,
+    "mean_absric": 0.04722865814343967,
+    "mean_q": 0.5517033378756747,
+    "best_absric_so_far": 0.08065136002412511,
+    "best_q_so_far": 0.8253493456560745
+   },
+   {
+    "round": 5,
+    "n_new": 5,
+    "mean_absric": 0.06553072546899427,
+    "mean_q": 0.6926900715158097,
+    "best_absric_so_far": 0.08065136002412511,
+    "best_q_so_far": 0.8253493456560745
+   },
+   {
+    "round": 6,
+    "n_new": 6,
+    "mean_absric": 0.03110274036648845,
+    "mean_q": 0.5941224100892865,
+    "best_absric_so_far": 0.08065136002412511,
+    "best_q_so_far": 0.8527593271508817
+   },
+   {
+    "round": 7,
+    "n_new": 5,
+    "mean_absric": 0.05603096285010432,
+    "mean_q": 0.7885547423040202,
+    "best_absric_so_far": 0.08065136002412511,
+    "best_q_so_far": 0.8619317747314499
+   },
+   {
+    "round": 8,
+    "n_new": 0,
+    "mean_absric": null,
+    "mean_q": null,
+    "best_absric_so_far": 0.08065136002412511,
+    "best_q_so_far": 0.8619317747314499
+   },
+   {
+    "round": 9,
+    "n_new": 0,
+    "mean_absric": null,
+    "mean_q": null,
+    "best_absric_so_far": 0.08065136002412511,
+    "best_q_so_far": 0.8619317747314499
+   },
+   {
+    "round": 10,
+    "n_new": 4,
+    "mean_absric": 0.06430259858667471,
+    "mean_q": 0.7464015019667096,
+    "best_absric_so_far": 0.08065136002412511,
+    "best_q_so_far": 0.8619317747314499
+   },
+   {
+    "round": 11,
+    "n_new": 6,
+    "mean_absric": 0.06219042220541665,
+    "mean_q": 0.7518162982014299,
+    "best_absric_so_far": 0.08065136002412511,
+    "best_q_so_far": 0.8619317747314499
+   },
+   {
+    "round": 12,
+    "n_new": 0,
+    "mean_absric": null,
+    "mean_q": null,
+    "best_absric_so_far": 0.08065136002412511,
+    "best_q_so_far": 0.8619317747314499
+   },
+   {
+    "round": 13,
+    "n_new": 7,
+    "mean_absric": 0.03837657709357846,
+    "mean_q": 0.5919196321887459,
+    "best_absric_so_far": 0.08065136002412511,
+    "best_q_so_far": 0.8619317747314499
+   },
+   {
+    "round": 14,
+    "n_new": 7,
+    "mean_absric": 0.06088460926880374,
+    "mean_q": 0.7177491942128199,
+    "best_absric_so_far": 0.08065136002412511,
+    "best_q_so_far": 0.8619317747314499
+   },
+   {
+    "round": 15,
+    "n_new": 5,
+    "mean_absric": 0.06157125759200479,
+    "mean_q": 0.7608409627653656,
+    "best_absric_so_far": 0.08446542618147833,
+    "best_q_so_far": 0.8619317747314499
+   },
+   {
+    "round": 16,
+    "n_new": 0,
+    "mean_absric": null,
+    "mean_q": null,
+    "best_absric_so_far": 0.08446542618147833,
+    "best_q_so_far": 0.8619317747314499
+   },
+   {
+    "round": 17,
+    "n_new": 6,
+    "mean_absric": 0.04779301044839015,
+    "mean_q": 0.6256187861190871,
+    "best_absric_so_far": 0.08446542618147833,
+    "best_q_so_far": 0.8845698780907497
+   },
+   {
+    "round": 18,
+    "n_new": 5,
+    "mean_absric": 0.06126094798843436,
+    "mean_q": 0.740990798729764,
+    "best_absric_so_far": 0.08446542618147833,
+    "best_q_so_far": 0.8853228132260682
+   },
+   {
+    "round": 19,
+    "n_new": 5,
+    "mean_absric": 0.058846841923606376,
+    "mean_q": 0.6864638248984678,
+    "best_absric_so_far": 0.08446542618147833,
+    "best_q_so_far": 0.8853228132260682
+   },
+   {
+    "round": 20,
+    "n_new": 0,
+    "mean_absric": null,
+    "mean_q": null,
+    "best_absric_so_far": 0.08446542618147833,
+    "best_q_so_far": 0.8853228132260682
+   },
+   {
+    "round": 21,
+    "n_new": 0,
+    "mean_absric": null,
+    "mean_q": null,
+    "best_absric_so_far": 0.08446542618147833,
+    "best_q_so_far": 0.8853228132260682
+   },
+   {
+    "round": 22,
+    "n_new": 4,
+    "mean_absric": 0.0545011707031147,
+    "mean_q": 0.6952583759409703,
+    "best_absric_so_far": 0.08446542618147833,
+    "best_q_so_far": 0.8853228132260682
+   },
+   {
+    "round": 23,
+    "n_new": 8,
+    "mean_absric": 0.04386834045067655,
+    "mean_q": 0.664786892512633,
+    "best_absric_so_far": 0.08446542618147833,
+    "best_q_so_far": 0.8853228132260682
+   },
+   {
+    "round": 24,
+    "n_new": 7,
+    "mean_absric": 0.053241531265343534,
+    "mean_q": 0.6567392577731129,
+    "best_absric_so_far": 0.08446542618147833,
+    "best_q_so_far": 0.8853228132260682
+   },
+   {
+    "round": 25,
+    "n_new": 3,
+    "mean_absric": 0.016905465666034524,
+    "mean_q": 0.3750480926531599,
+    "best_absric_so_far": 0.08446542618147833,
+    "best_q_so_far": 0.8853228132260682
+   }
+  ],
+  "thirds": [
+   {
+    "n": 33,
+    "mean_absric": 0.04942048982231773,
+    "median_absric": 0.05889134541633206,
+    "mean_q": 0.6334272753207836,
+    "share_absric_ge_0.04": 0.6666666666666666
+   },
+   {
+    "n": 33,
+    "mean_absric": 0.05458194322448516,
+    "median_absric": 0.057510117365221936,
+    "mean_q": 0.6938370335852806,
+    "share_absric_ge_0.04": 0.8484848484848485
+   },
+   {
+    "n": 32,
+    "mean_absric": 0.04977804599479947,
+    "median_absric": 0.06005055495379427,
+    "mean_q": 0.654966276386793,
+    "share_absric_ge_0.04": 0.71875
+   }
+  ],
+  "top5_nodes": [
+   {
+    "round": 15,
+    "ric": 0.08446542618147833,
+    "q": 0.792327848537667,
+    "expr": "mul(add(rank(decay_linear(div(sub(close, vwap), sub(high, low)), 5)), rank(free_turn)), -0.5)"
+   },
+   {
+    "round": 1,
+    "ric": -0.08065136002412511,
+    "q": 0.8253493456560745,
+    "expr": "add(rank(decay_linear(div(sub(close, vwap), sub(high, low)), 5)), rank(decay_linear(free_turn, 5)))"
+   },
+   {
+    "round": 24,
+    "ric": 0.07902526428643339,
+    "q": 0.7020765480384151,
+    "expr": "rank_sub(decay_linear(div(sub(vwap, close), decay_linear(sub(high, low), 5)), 5), ts_rank(free_turn, 10))"
+   },
+   {
+    "round": 24,
+    "ric": -0.07845602292274363,
+    "q": 0.8208696928404559,
+    "expr": "mul(rank(decay_linear(div(sub(close, vwap), vwap), 5)), rank(free_turn))"
+   },
+   {
+    "round": 4,
+    "ric": -0.07844708896515014,
+    "q": 0.7088128247509924,
+    "expr": "add(rank(decay_linear(div(sub(close, vwap), sub(high, low)), 5)), rank(ts_zscore(free_turn, 10)))"
+   }
+  ],
+  "child_vs_parent": {
+   "n": 98,
+   "share_absric_improved": 0.5204081632653061,
+   "mean_delta_absric": 0.006374254232302386,
+   "median_delta_absric": 0.0030177270832048636,
+   "share_q_improved": 0.5204081632653061,
+   "mean_delta_q": 0.03966941219192458
+  },
+  "lineage_depth": {
+   "0": 2,
+   "1": 8,
+   "2": 28,
+   "3": 35,
+   "4": 16,
+   "5": 6,
+   "6": 5
+  },
+  "root_share": {
+   "b6d9107b": 26,
+   "fcb776bb": 74
+  },
+  "n_nodes": 100,
+  "field_usage_share": {
+   "open": 0.0,
+   "high": 0.8,
+   "low": 0.8,
+   "close": 1.0,
+   "volume": 0.08,
+   "vwap": 0.91,
+   "turn": 0.06,
+   "free_turn": 0.94,
+   "returns": 0.06
+  },
+  "operator_usage_share": {
+   "sub": 0.99,
+   "div": 0.98,
+   "rank": 0.84,
+   "mul": 0.81,
+   "decay_linear": 0.5,
+   "ts_zscore": 0.47,
+   "add": 0.36,
+   "ts_rank": 0.21,
+   "sigmoid": 0.15,
+   "delta": 0.11,
+   "rank_sub": 0.09,
+   "abs": 0.07,
+   "ts_stddev": 0.07,
+   "ts_sum": 0.06
+  },
+  "window_usage": {
+   "5": 86,
+   "20": 54,
+   "10": 25
+  },
+  "family_share": {
+   "turnover": 0.98,
+   "close_vs_vwap": 0.78,
+   "close_location(CLV)": 0.22,
+   "volume": 0.08,
+   "past_return": 0.06
+  },
+  "sign_share_negative_ic": 0.69,
+  "hypothesis_expected_direction": {
+   "negative": 43,
+   "negative — higher values of the conditioned signal (weak close in range, close below VWAP, elevated volatility-scaled free-turnover z-score) predict lower next-day returns": 1,
+   "positive": 6,
+   "negative cross-sectional rank IC with next-day returns": 1,
+   "positive cross-sectional rank IC and positive top-minus-bottom quintile spread for next-day returns": 1,
+   "Negative: higher recent normalized close-to-VWAP premium combined with high free-float turnover predicts lower next-day returns.": 1,
+   "Negative for the raw composite (high range-normalized close-to-VWAP plus high free-turn rank predicts lower next-day returns), implying positive rank IC for the negated signal.": 1,
+   "High-score stocks underperform low-score stocks, giving negative rank IC with next-day returns.": 1,
+   "Positive for the low-overextension score; equivalently negative for the raw high-overextension/high-free-turnover signal.": 1,
+   "Higher reversal signal (more negative scaled close-to-VWAP gap with elevated free_turn) predicts higher next-day returns; raw close-to-VWAP gap should be negatively related to next-day returns.": 1,
+   "negative — higher values of the range-normalized, turnover-amplified close-above-VWAP score predict lower next-day returns, so the reversed score has positive predictive rank IC": 1,
+   "Positive rank IC for the inverted (short-side) composite: stocks with high intraday close strength relative to VWAP combined with high free-float turnover are predicted to underperform over the next day.": 1,
+   "positive overall, with attenuation or reversal at extreme free_turn": 1,
+   "negative (higher factor values predict lower next-day returns)": 1,
+   "Positive rank IC for the contrarian score; raw high close-to-VWAP pressure with high free turnover should predict lower next-day returns.": 1,
+   "negative cross-sectional rank IC: higher factor values predict lower next-day returns": 1,
+   "negative rank IC; higher signal values predict lower next-day returns": 1,
+   "Positive for the inverted smoothed score; equivalently negative for the raw normalized close-to-VWAP premium conditioned on free-float turnover.": 1,
+   "negative: higher same-day close-VWAP gap and higher free-float turnover jointly predict lower next-day returns; the tradable factor is the negated composite (long low scores, short high scores)": 1,
+   "positive rank IC for next-day returns; below-VWAP/high-free-turn names outperform above-VWAP/high-free-turn names": 1,
+   "negative for the close-to-VWAP deviation signal; higher deviation predicts lower next-day returns, especially at high free_turn": 1,
+   "positive rank IC and positive top-minus-bottom decile next-day return for the bounded-tail interaction factor": 1,
+   "positive cross-sectional rank IC with next-day returns": 1,
+   "positive rank IC and positive top-minus-bottom next-day return spread": 1,
+   "negative: higher score predicts lower next-day return": 1,
+   "Positive rank IC and positive top-minus-bottom next-day return for the described long-short orientation.": 1,
+   "Negative cross-sectional rank IC; high-exposure stocks underperform low-exposure stocks over the next day.": 1,
+   "negative for the interaction signal (higher intraday buying pressure times abnormal free_turn predicts lower next-day return)": 1,
+   "positive: higher factor scores predicting higher next-day returns, with the long (top-20) leg earning positive mean next-day return and rank IC mean strictly greater than the parent's 0.00126": 1,
+   "positive: higher factor scores predict higher next-day returns": 1,
+   "negative: high close-to-VWAP extension combined with persistently elevated free-float turnover predicts lower forward returns; the long-short spread is negative while the complement (low extension with non-persistent turnover) outperforms.": 1,
+   "positive: higher range-normalized close-to-VWAP dislocation combined with abnormally high free-float turnover and day-to-day persistence predicts higher next-day returns": 1,
+   "Positive: higher composite score (more stable and non-extreme gap, lower free turnover) is associated with higher next-day returns.": 1,
+   "negative: higher factor score (close near range high on elevated standardized free-float turnover) predicts lower forward 5-day returns; lower factor score predicts higher forward returns.": 1,
+   "negative rank IC; high signal values predict lower next-day returns": 1,
+   "positive for high factor values versus low factor values over the next trading day": 1,
+   "negative: higher composite signal values predict lower next-day returns": 1,
+   "Negative cross-sectional rank IC with next-day returns; high intraday-strength/high-free_turn names underperform low intraday-strength/high-free_turn names.": 1,
+   "positive: higher factor values are expected to predict higher next-day cross-sectional returns": 1,
+   "negative: higher crowded-strong-close signal values predict lower next-day cross-sectional returns": 1,
+   "negative: higher signal values predict lower next-day returns": 1,
+   "Positive: larger close-below-VWAP gaps and higher free_turn should map to higher next-day cross-sectional return ranks.": 1,
+   "negative: higher hypothesized scores correspond to lower next-day cross-sectional returns (negative rank IC)": 1,
+   "negative: higher signal predicts lower next-day return": 1,
+   "Higher factor values are expected to predict higher next-day returns.": 1,
+   "positive for the low-gap/low-turnover signal; equivalently negative for the raw high-gap/high-free-turnover indicator": 1,
+   "negative: higher values of the reversal construct predict lower next-day cross-sectional returns": 1,
+   "negative (higher interaction score, i.e. close above VWAP on abnormally high free-float turnover, predicts lower next-day relative return)": 1,
+   "negative for the parent orientation (high range-normalized close-vwap premium with elevated free-turn z-score predicts lower forward returns); equivalently positive for the sign-reversed signal": 1,
+   "negative: higher composite overreaction signal predicts lower next-day returns": 1,
+   "Positive rank IC for the hypothesized reversal signal; stocks with low close relative to VWAP and high free-float turnover are expected to outperform next day, while stocks with high close relative to VWAP and high free-float turnover are expected to underperform.": 1,
+   "negative rank IC with next-day returns; high signal values predict lower next-day returns, especially among high-free-turn stocks": 1,
+   "negative (higher signal predicts lower next-day return)": 1,
+   "Negative cross-sectional rank IC overall (high factor → lower next-day return), with a positive mean return in the extreme top tail.": 1,
+   "negative: higher gated reversal scores (close well above VWAP on abnormally high free-float turnover) predict lower next-day returns, so the factor is used with a negative sign and the expected rank IC of the negated factor is positive": 1
+  },
+  "hypothesis_keyword_share": {
+   "reversal": 0.5098039215686274,
+   "revert": 0.2549019607843137,
+   "momentum": 0.0196078431372549,
+   "continuation": 0.029411764705882353,
+   "overextended": 0.0392156862745098,
+   "exhaustion": 0.058823529411764705,
+   "liquidity": 0.7647058823529411,
+   "crowd": 0.39215686274509803,
+   "fundamental": 0.06862745098039216,
+   "industry": 0.0,
+   "size": 0.0392156862745098,
+   "volatility": 0.18627450980392157,
+   "trend": 0.00980392156862745,
+   "close location": 0.10784313725490197,
+   "vwap": 0.9019607843137255,
+   "turnover": 0.9901960784313726
+  },
+  "n_hypotheses": 102,
+  "mean_pairwise_structure_sim": 0.1444670549309587,
+  "share_pairs_struct_edge": 0.4064646464646465,
+  "share_pairs_corr_edge": 0.4129292929292929,
+  "mean_corr_weight_on_edges": 0.611764172941388,
+  "birth_max_abs_corr": {
+   "n": 103,
+   "median": 0.8314117796031256,
+   "share_ge_0.7": 0.6699029126213593,
+   "share_ge_0.5": 0.8932038834951457
+  },
+  "library_status": {
+   "accepted": 84,
+   "rejected": 19
+  },
+  "is_vs_oos": {
+   "n": 103,
+   "sign_agree": 1.0,
+   "mean_abs_is": 0.050828569618078495,
+   "mean_abs_oos": 0.05083216016672981
+  },
+  "llm_calls_final": 421,
+  "llm_status": {
+   "succeeded": 405,
+   "failed": 16
+  },
+  "llm_by_step": {
+   "llm:hypothesis": {
+    "calls": 106,
+    "in_tok": 140620,
+    "out_tok": 191719,
+    "sec": 1449
+   },
+   "llm:graph_factor_design": {
+    "calls": 100,
+    "in_tok": 396548,
+    "out_tok": 431494,
+    "sec": 2807
+   },
+   "llm:factor_expression": {
+    "calls": 212,
+    "in_tok": 776262,
+    "out_tok": 311647,
+    "sec": 2040
+   },
+   "llm:factor_design": {
+    "calls": 2,
+    "in_tok": 7308,
+    "out_tok": 4753,
+    "sec": 45
+   },
+   "llm:expression_repair": {
+    "calls": 1,
+    "in_tok": 4215,
+    "out_tok": 1617,
+    "sec": 7
+   }
+  },
+  "llm_tokens_total": 2266183,
+  "llm_failures": {
+   "?": 16
+  },
+  "first_last_generation": [
+   "2026-12-02T18:47:39.058020Z",
+   "2026-12-02T19:43:26.346256Z"
+  ]
+ }
+}
