@@ -1,0 +1,261 @@
+﻿python.exe : 23:51:01 INFO run=trial-001 Mining started architecture=graph resume=False output=C:/Users/Administrator/c
+osmosalpha-runs\trial-001
+At line:1 char:368
++ ... StartNew(); & .\.venv\Scripts\python.exe -m cosmosalpha run --config  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (23:51:01 INFO r...-runs\trial-001:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+23:51:01 INFO run=trial-001 Data preparation started
+[5732:MainThread](2026-12-02 23:51:04,528) INFO - qlib.Initialization - [config.py:452] - default_conf: client.
+2026/12/02 23:51:06 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+[5732:MainThread](2026-12-02 23:51:06,589) INFO - qlib.Initialization - [__init__.py:75] - qlib successfully initialize
+d based on client settings.
+[5732:MainThread](2026-12-02 23:51:06,589) INFO - qlib.Initialization - [__init__.py:77] - data_path={'__DEFAULT_FREQ':
+ WindowsPath('E:/yifei/CosmosAlpha/data/snapshots/cosmosalpha-zenodo-23857833/qlib_bin')}
+23:51:06 INFO run=trial-001 Market data loading started
+[5732:MainThread](2026-12-02 23:51:06,591) INFO - qlib.Initialization - [config.py:452] - default_conf: client.
+[5732:MainThread](2026-12-02 23:51:06,592) INFO - qlib.Initialization - [__init__.py:75] - qlib successfully initialize
+d based on client settings.
+[5732:MainThread](2026-12-02 23:51:06,593) INFO - qlib.Initialization - [__init__.py:77] - data_path={'__DEFAULT_FREQ':
+ WindowsPath('E:/yifei/CosmosAlpha/data/snapshots/cosmosalpha-zenodo-23857833/qlib_bin')}
+2026/12/02 23:51:12 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:51:16 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:51:19 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:51:22 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:51:26 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:51:29 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:51:32 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:51:35 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:51:39 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:51:42 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:51:45 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:51:49 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:51:52 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:51:55 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:51:58 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:52:02 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:52:05 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:52:10 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+23:52:14 INFO run=trial-001 Market data loading completed elapsed=68.38s
+23:52:14 INFO run=trial-001 Mask data loading started
+[5732:MainThread](2026-12-02 23:52:14,972) INFO - qlib.Initialization - [config.py:452] - default_conf: client.
+[5732:MainThread](2026-12-02 23:52:14,973) INFO - qlib.Initialization - [__init__.py:75] - qlib successfully initialize
+d based on client settings.
+[5732:MainThread](2026-12-02 23:52:14,973) INFO - qlib.Initialization - [__init__.py:77] - data_path={'__DEFAULT_FREQ':
+ WindowsPath('E:/yifei/CosmosAlpha/data/snapshots/cosmosalpha-zenodo-23857833/qlib_mask_bin')}
+2026/12/02 23:52:20 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:52:23 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:52:26 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:52:30 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:52:33 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:52:36 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:52:39 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:52:42 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:52:46 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:52:49 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:52:52 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:52:55 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:52:58 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:53:02 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:53:05 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:53:08 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:53:11 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:53:15 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+23:53:19 INFO run=trial-001 Mask data loading completed elapsed=64.43s
+23:53:19 INFO run=trial-001 Exposure data loading started
+[5732:MainThread](2026-12-02 23:53:19,401) INFO - qlib.Initialization - [config.py:452] - default_conf: client.
+[5732:MainThread](2026-12-02 23:53:19,403) INFO - qlib.Initialization - [__init__.py:75] - qlib successfully initialize
+d based on client settings.
+[5732:MainThread](2026-12-02 23:53:19,403) INFO - qlib.Initialization - [__init__.py:77] - data_path={'__DEFAULT_FREQ':
+ WindowsPath('E:/yifei/CosmosAlpha/data/snapshots/cosmosalpha-zenodo-23857833/qlib_exposure_bin')}
+2026/12/02 23:53:24 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:53:28 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:53:31 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:53:34 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:53:37 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:53:41 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:53:44 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:53:47 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:53:51 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:53:54 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:53:57 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:54:00 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:54:03 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:54:07 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:54:10 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:54:13 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:54:17 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/02 23:54:20 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at E:\yifei\CosmosAlpha\.venv
+\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it sh
+ips with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+23:54:23 INFO run=trial-001 Exposure data loading completed elapsed=63.83s
+23:54:23 INFO run=trial-001 Data alignment and snapshot preparation started
+23:54:39 INFO run=trial-001 Data alignment and snapshot preparation completed elapsed=16.56s
+23:54:40 INFO run=trial-001 Data ready stocks=629 dates=2286 samples=685511 elapsed=218.34s
+23:54:42 INFO run=trial-001 Graph initialization started mode=cold target_nodes=2
+23:54:42 INFO run=trial-001 cycle=graph-initial-b3cc4689824ec1d7 Hypothesis generation started
+23:54:54 INFO run=trial-001 cycle=graph-initial-b3cc4689824ec1d7 Hypothesis generation completed elapsed=11.87s
+23:54:54 INFO run=trial-001 cycle=graph-initial-b3cc4689824ec1d7 Factor design started
+23:55:04 INFO run=trial-001 cycle=graph-initial-b3cc4689824ec1d7 Factor design completed elapsed=10.65s
+23:55:04 INFO run=trial-001 cycle=graph-initial-b3cc4689824ec1d7 Expression generation started
+23:55:05 INFO run=trial-001 cycle=graph-initial-b3cc4689824ec1d7 Expression generation completed elapsed=1.23s
+23:55:06 INFO run=trial-001 cycle=graph-initial-b3cc4689824ec1d7 Forward return calculation started
+23:55:07 INFO run=trial-001 cycle=graph-initial-b3cc4689824ec1d7 Forward return calculation completed elapsed=1.88s
+23:55:07 INFO run=trial-001 cycle=graph-initial-b3cc4689824ec1d7 Factor calculation started
+23:55:09 INFO run=trial-001 cycle=graph-initial-b3cc4689824ec1d7 Factor calculation completed elapsed=1.21s
+23:55:09 INFO run=trial-001 cycle=graph-initial-b3cc4689824ec1d7 Factor neutralization started
+23:55:11 INFO run=trial-001 cycle=graph-initial-b3cc4689824ec1d7 Factor neutralization completed elapsed=2.64s
+23:55:11 INFO run=trial-001 cycle=graph-initial-b3cc4689824ec1d7 Factor evaluation started
+23:55:12 INFO run=trial-001 cycle=graph-initial-b3cc4689824ec1d7 Factor evaluation completed factor=bde44065144f rank_i
+c=-0.02439 status=accepted reason=PASS_RANKIC_THRESHOLD elapsed=0.24s
+23:55:12 INFO run=trial-001 cycle=graph-initial-b3cc4689824ec1d7 Research feedback started
+23:55:12 INFO run=trial-001 cycle=graph-initial-b3cc4689824ec1d7 Research feedback completed elapsed=0.00s
+23:55:12 INFO run=trial-001 cycle=graph-initial-b3cc4689824ec1d7 Cycle completed accepted=1 rejected=0 failed=0 resumed
+=False
+23:55:12 INFO run=trial-001 Graph initialization progress attempt=graph-initial-b3cc4689824ec1d7 nodes=1/2
+23:55:12 INFO run=trial-001 cycle=graph-initial-0001-5182f29671879136 Hypothesis generation started
+23:55:18 INFO run=trial-001 cycle=graph-initial-0001-5182f29671879136 Hypothesis generation completed elapsed=6.37s
+23:55:18 INFO run=trial-001 cycle=graph-initial-0001-5182f29671879136 Factor design started
+23:55:28 INFO run=trial-001 cycle=graph-initial-0001-5182f29671879136 Factor design completed elapsed=9.51s
+23:55:28 INFO run=trial-001 cycle=graph-initial-0001-5182f29671879136 Expression generation started
+23:55:30 INFO run=trial-001 cycle=graph-initial-0001-5182f29671879136 Expression generation completed elapsed=2.91s
+23:55:30 INFO run=trial-001 cycle=graph-initial-0001-5182f29671879136 Forward return calculation started
+23:55:30 INFO run=trial-001 cycle=graph-initial-0001-5182f29671879136 Forward return calculation completed elapsed=0.00
+s
+23:55:31 INFO run=trial-001 cycle=graph-initial-0001-5182f29671879136 Factor calculation started
+23:55:31 INFO run=trial-001 cycle=graph-initial-0001-5182f29671879136 Factor calculation completed elapsed=0.46s
+23:55:31 INFO run=trial-001 cycle=graph-initial-0001-5182f29671879136 Factor neutralization started
+23:55:33 INFO run=trial-001 cycle=graph-initial-0001-5182f29671879136 Factor neutralization completed elapsed=2.26s
+23:55:33 INFO run=trial-001 cycle=graph-initial-0001-5182f29671879136 Factor evaluation started
+23:55:34 INFO run=trial-001 cycle=graph-initial-0001-5182f29671879136 Factor evaluation completed factor=346569d49864 r
+ank_ic=0.05495 status=accepted reason=PASS_RANKIC_THRESHOLD elapsed=0.28s
+23:55:34 INFO run=trial-001 cycle=graph-initial-0001-5182f29671879136 Research feedback started
+23:55:34 INFO run=trial-001 cycle=graph-initial-0001-5182f29671879136 Research feedback completed elapsed=0.00s
+23:55:34 INFO run=trial-001 cycle=graph-initial-0001-5182f29671879136 Cycle completed accepted=1 rejected=0 failed=0 re
+sumed=False
+23:55:34 INFO run=trial-001 Graph initialization progress attempt=graph-initial-0001-5182f29671879136 nodes=2/2
+23:55:34 INFO run=trial-001 Graph initialization completed nodes=2/2 expansion_attempts=0
+23:55:34 INFO run=trial-001 Graph correlation preparation started
+23:55:34 INFO run=trial-001 Graph correlation preparation completed elapsed=0.55s
+23:55:34 INFO run=trial-001 Graph round started index=1 attempts=0/4 nodes=2 parents=2
+23:55:34 INFO run=trial-001 cycle=graph-round-0000-attempt-38cdc9805c1dec84 Hypothesis generation started
+23:55:34 INFO run=trial-001 cycle=graph-round-0000-attempt-53091f20791b1e52 Hypothesis generation started
+23:55:51 INFO run=trial-001 cycle=graph-round-0000-attempt-38cdc9805c1dec84 Hypothesis generation completed elapsed=17.
+21s
+23:55:51 INFO run=trial-001 cycle=graph-round-0000-attempt-38cdc9805c1dec84 Factor design started
+23:55:55 INFO run=trial-001 cycle=graph-round-0000-attempt-53091f20791b1e52 Hypothesis generation completed elapsed=20.
+41s
+23:55:55 INFO run=trial-001 cycle=graph-round-0000-attempt-53091f20791b1e52 Factor design started
+23:56:11 INFO run=trial-001 cycle=graph-round-0000-attempt-38cdc9805c1dec84 Factor design completed elapsed=19.97s
+23:56:11 INFO run=trial-001 cycle=graph-round-0000-attempt-38cdc9805c1dec84 Expression generation started
+23:56:14 INFO run=trial-001 cycle=graph-round-0000-attempt-53091f20791b1e52 Factor design completed elapsed=19.30s
+23:56:14 INFO run=trial-001 cycle=graph-round-0000-attempt-53091f20791b1e52 Expression generation started
